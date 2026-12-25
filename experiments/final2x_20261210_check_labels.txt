@@ -1,0 +1,88 @@
+20261214_000936_ids_freeze_hold_1of6          exp=freeze    frames= 87007 active= 3081
+20261214_012453_ids_freeze_hold_2of6          exp=freeze    frames= 75025 active= 2923
+20261214_023910_ids_freeze_hold_3of6          exp=freeze    frames= 75572 active= 3110
+20261214_035324_ids_freeze_hold_4of6          exp=freeze    frames= 67832 active= 2902
+20261214_050737_ids_freeze_hold_5of6          exp=freeze    frames= 73471 active= 3030
+20261214_062245_ids_freeze_hold_6of6          exp=freeze    frames= 72631 active= 3003
+20261214_073754_ids_freeze_delay_1of6         exp=freeze    frames= 68595 active= 8642
+20261214_085259_ids_freeze_delay_2of6         exp=freeze    frames= 69436 active= 6908
+20261214_100703_ids_freeze_delay_3of6         exp=freeze    frames= 70636 active= 7802
+20261214_112119_ids_freeze_delay_4of6         exp=freeze    frames= 83590 active= 9897
+20261214_123704_ids_freeze_delay_5of6         exp=freeze    frames= 71682 active= 7342
+20261214_135122_ids_freeze_delay_6of6         exp=freeze    frames= 70171 active= 7496
+20261212_182949_ids_gamma_1of12               exp=gamma     frames= 66469 active= 9726
+20261212_194351_ids_gamma_2of12               exp=gamma     frames= 75755 active=11360
+20261212_205859_ids_gamma_3of12               exp=gamma     frames= 69333 active= 8961
+20261212_221324_ids_gamma_4of12               exp=gamma     frames= 63359 active= 8293
+20261212_232659_ids_gamma_5of12               exp=gamma     frames= 65201 active= 8659
+20261213_004036_ids_gamma_6of12               exp=gamma     frames= 74249 active=10260
+20261213_015532_ids_gamma_7of12               exp=gamma     frames= 66121 active= 7715
+20261213_030929_ids_gamma_8of12               exp=gamma     frames= 69047 active= 9820
+20261213_042340_ids_gamma_9of12               exp=gamma     frames= 79772 active=11122
+20261213_053802_ids_gamma_10of12              exp=gamma     frames= 68145 active= 8540
+20261213_065229_ids_gamma_11of12              exp=gamma     frames= 68513 active= 8903
+20261213_080603_ids_gamma_12of12              exp=gamma     frames= 74189 active=11193
+20261213_092027_ids_glare_1of12               exp=glare     frames= 67589 active= 5552
+20261213_103426_ids_glare_2of12               exp=glare     frames= 82887 active= 5322
+20261213_115001_ids_glare_3of12               exp=glare     frames= 65431 active= 5078
+20261213_130355_ids_glare_4of12               exp=glare     frames= 66136 active= 4653
+20261213_141732_ids_glare_5of12               exp=glare     frames= 66617 active= 5078
+20261213_153126_ids_glare_6of12               exp=glare     frames= 68708 active= 5115
+20261213_164540_ids_glare_7of12               exp=glare     frames= 67843 active= 5350
+20261213_180002_ids_glare_8of12               exp=glare     frames= 67086 active= 5029
+20261213_191340_ids_glare_9of12               exp=glare     frames= 65655 active= 5110
+20261213_202735_ids_glare_10of12              exp=glare     frames= 67763 active= 5396
+20261213_214135_ids_glare_11of12              exp=glare     frames= 66374 active= 5488
+20261213_225533_ids_glare_12of12              exp=glare     frames= 67771 active= 4410
+20261211_061815_ids_move_in_1of10             exp=move_in   frames= 75182 active= 1484
+20261211_073352_ids_move_in_2of10             exp=move_in   frames= 88036 active= 1452
+20261211_085002_ids_move_in_3of10             exp=move_in   frames= 85985 active= 1533
+20261211_100610_ids_move_in_4of10             exp=move_in   frames= 75722 active= 1524
+20261211_112143_ids_move_in_5of10             exp=move_in   frames= 76918 active= 1524
+20261211_123734_ids_move_in_6of10             exp=move_in   frames= 75852 active= 1563
+20261211_135309_ids_move_in_7of10             exp=move_in   frames= 74388 active= 1432
+20261211_150834_ids_move_in_8of10             exp=move_in   frames= 74239 active= 1417
+20261211_162355_ids_move_in_9of10             exp=move_in   frames= 76385 active= 1489
+20261211_173927_ids_move_in_10of10            exp=move_in   frames= 75345 active= 1415
+20261211_185440_ids_move_out_1of10            exp=move_out  frames= 70618 active= 2973
+20261211_200859_ids_move_out_2of10            exp=move_out  frames= 79336 active= 3366
+20261211_212338_ids_move_out_3of10            exp=move_out  frames= 72043 active= 3433
+20261211_223801_ids_move_out_4of10            exp=move_out  frames= 76212 active= 2911
+20261211_235217_ids_move_out_5of10            exp=move_out  frames= 77071 active= 3487
+20261212_010731_ids_move_out_6of10            exp=move_out  frames= 70090 active= 2449
+20261212_022128_ids_move_out_7of10            exp=move_out  frames= 71455 active= 2379
+20261212_033559_ids_move_out_8of10            exp=move_out  frames= 72581 active= 2840
+20261212_045039_ids_move_out_9of10            exp=move_out  frames= 79893 active= 3070
+20261212_060627_ids_move_out_10of10           exp=move_out  frames= 73098 active= 3126
+20261210_151922_ids_normal_1of12              exp=normal    frames= 71632 active=    0
+20261210_163349_ids_normal_2of12              exp=normal    frames= 76700 active=    0
+20261210_174821_ids_normal_3of12              exp=normal    frames= 71829 active=    0
+20261210_190346_ids_normal_4of12              exp=normal    frames= 73265 active=    0
+20261210_201918_ids_normal_5of12              exp=normal    frames= 72048 active=    0
+20261210_213339_ids_normal_6of12              exp=normal    frames= 74164 active=    0
+20261210_224854_ids_normal_7of12              exp=normal    frames= 68325 active=    0
+20261211_000300_ids_normal_8of12              exp=normal    frames= 72960 active=    0
+20261211_011709_ids_normal_9of12              exp=normal    frames= 71301 active=    0
+20261211_023130_ids_normal_10of12             exp=normal    frames= 74176 active=    0
+20261211_034652_ids_normal_11of12             exp=normal    frames= 81838 active=    0
+20261211_050237_ids_normal_12of12             exp=normal    frames= 81369 active=    0
+20261212_072143_ids_overlay_bal_final2x_20261210_1 exp=overlay   frames= 55170 active= 5727
+20261212_082803_ids_overlay_bal_final2x_20261210_2 exp=overlay   frames= 79683 active= 8861
+20261212_093551_ids_overlay_bal_final2x_20261210_3 exp=overlay   frames= 51188 active= 7711
+20261212_104204_ids_overlay_bal_final2x_20261210_4 exp=overlay   frames= 58669 active= 7340
+20261212_114839_ids_overlay_bal_final2x_20261210_5 exp=overlay   frames= 64036 active=10453
+20261212_125546_ids_overlay_bal_final2x_20261210_6 exp=overlay   frames= 55126 active= 5181
+20261212_140201_ids_overlay_bal_final2x_20261210_7 exp=overlay   frames= 62705 active= 8679
+20261212_150859_ids_overlay_bal_final2x_20261210_8 exp=overlay   frames= 58335 active=10084
+20261212_161554_ids_overlay_bal_final2x_20261210_9 exp=overlay   frames= 54947 active= 7733
+20261212_172242_ids_overlay_bal_final2x_20261210_10 exp=overlay   frames= 66089 active= 9435
+
+key sets seen: 1 -> sizes [38]
+attack.params freeze   : [['delay', 'frames', 'mode', 'start_dist_m']]
+attack.params gamma    : [['cast', 'contrast', 'frames', 'gamma', 'start_dist_m']]
+attack.params glare    : [['bloom', 'color', 'frames', 'intensity', 'offset', 'size', 'start_dist_m']]
+attack.params move_in  : [['conf', 'frames', 'start_dist_m']]
+attack.params move_out : [['frames', 'start_dist_m']]
+attack.params overlay  : [['family', 'frames', 'patch_id', 'patch_kind', 'pos', 'size', 'start_dist_m']]
+
+OK: every run uses the same label format
