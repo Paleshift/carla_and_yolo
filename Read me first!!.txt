@@ -1,0 +1,46 @@
+1. 권장 환경: Ubuntu 22.04, NVIDIA GPU 8 GB 이상 (실험 PC는 i9-10920X, RAM 96 GB, RTX 2070 SUPER)
+	a. 기록 분석과 IDS 채점만 할 때는 GPU와 CARLA 없이 Windows에서도 실행 가능
+
+2. CARLA 0.9.15 설치
+	a. sudo apt install -y libomp5 libvulkan1 vulkan-tools
+	b. mkdir -p ~/carla && cd ~/carla
+	c. wget https://carla-releases.s3.us-east-005.backblazeb2.com/Linux/CARLA_0.9.15.tar.gz
+	d. tar -xzf CARLA_0.9.15.tar.gz
+
+3. 파이썬 환경 설치 (Miniforge 설치 후 진행)
+	a. conda create -n carla python=3.10 -y
+	b. conda activate carla
+	c. pip install carla==0.9.15 numpy==1.26.4 "opencv-python<4.12" ultralytics supervision==0.27.0
+	d. pip install pygame matplotlib Pillow pandas scipy seaborn tqdm requests pyyaml scikit-learn
+
+4. 모델 가중치 준비 (레포에 포함하지 않음)
+	a. carla_scripts/yolov8s.pt, 모든 주행 실험에서 사용
+	b. controlloc/src/attack/local_yolos/yolov5/weights/yolov5s.pt, generate_patch.py로 YOLOv5 대상 패치를 만들 때만 사용
+	c. yolov5s.pt 주소: https://github.com/ultralytics/yolov5/releases/download/v7.0/yolov5s.pt
+
+5. 폴더 구성
+	a. carla_scripts, CARLA 구동 확인(simple_drive.py)과 첫 YOLOv8 긴급제동 실험(yolo_stop.py)
+	b. controlloc, 공격 7종 공통 실험 엔진(controlloc_sim.py), 적대적 패치 생성 코드, 생성한 패치
+	c. experiments, 공격별 수집 스크립트와 최종 수집 로그(각 폴더의 results/final2x_20261210)
+	d. ids_dataset, 학습과 테스트 분할표(split.csv), 데이터 로더, IDS 공통 실행기와 채점기
+	e. ids, 예시 규칙과 학습형 IDS 코드, 채점 결과(out/result_*.json)
+	f. analysis, 연구 결과의 수치를 로그에서 다시 계산하는 스크립트
+
+6. 주행 실험 실행 (CARLA는 스크립트가 직접 켜고 끔)
+	a. experiments/run_check_all.sh, 모든 실험을 2분씩 돌려 라벨 형식 점검
+	b. experiments/run_final2x.sh, 1시간 실행 78개 전체 수집
+	c. experiments/<실험>/run.sh, 실험 하나만 수집
+
+7. 로그 분석 실행
+	a. python analysis/quantify_attacks.py --blind-time, 공격별 충돌률과 못 본 시간별 충돌률
+	b. python analysis/rule_ids.py --out <결과 폴더>, 공격별 단일 규칙 평가
+	c. python ids_dataset/runner.py ids/example_rule/ids.py --split test, IDS 학습과 테스트 평가
+	d. python ids_dataset/leaderboard.py test, 저장된 IDS 결과 순위표
+
+8. 로그 파일 읽기
+	a. labels.jsonl.xz, 한 줄이 카메라 프레임 하나인 JSON을 xz로 압축한 파일
+	b. xzcat 또는 파이썬 lzma.open(경로, "rt")로 읽기 가능
+	c. summary.json, 실행 설정과 시도별 결과
+	d. log.txt, 실행 중 콘솔 출력
+
+9. 연구 배경, 라벨 항목, 실험 결과는 RESEARCH_NOTES.md 참고
