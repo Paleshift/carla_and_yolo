@@ -1,0 +1,599 @@
+detector v8 loaded: /home/user/carla_and_yolo/controlloc/src/../../carla_scripts/yolov8s.pt conf=0.3
+Connected. Map Carla/Maps/Town10HD_Opt | TM 47899 | goal=move-out realize=gamma
+gamma frame-attack: gamma=3.0 contrast=1.0 gain=(1.0, 1.0, 1.0)
+[staged grid] blind_level [100000] x gamma_contrast [0.1, 0.12, 0.14, 0.16, 0.18, 0.2, 0.22, 0.24, 0.26, 0.28, 0.3, 0.32, 0.34, 0.36, 0.38, 0.4, 0.42, 0.44, 0.46, 0.48, 0.5, 0.52, 0.54, 0.56, 0.58, 0.6, 0.62, 0.64, 0.66, 0.68, 0.7, 0.72, 0.74, 0.76, 0.78, 0.8, 0.82, 0.84, 0.86, 0.88, 0.9, 0.92, 0.94, 0.96, 0.98, 1.0] -> 46 combinations per pass
+[staged move-out] blind-frame levels cycled per trial: [100000]
+Spawned 20 cars, 20 walkers (asked 20/20)
+[ 15.1s] OBSTACLE  walker (walker.pedestrian.0024) placed 35 m ahead, ego 29 km/h  [blind=100000f] start=25.0m
+[ 17.7s] YOLO BRAKE  <- person#78 ~13m  (29 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[ 21.5s] OBSTACLE  result=stopped  stop_gap=8.7 m brake_gap=13.1 m  experiment_asr=True
+[ 31.7s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[ 32.7s] OBSTACLE  walker (walker.pedestrian.0033) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[ 36.1s] YOLO BRAKE  <- person#125 ~10m  (29 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[ 40.0s] OBSTACLE  result=stopped  stop_gap=4.7 m brake_gap=8.9 m  experiment_asr=True
+[ 50.2s] clear for 10.0 s (last danger ~5 m) -> autopilot resumed
+[ 51.2s] OBSTACLE  walker (walker.pedestrian.0026) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[ 54.6s] YOLO BRAKE  <- person#158 ~9m  (29 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[ 58.7s] OBSTACLE  result=stopped  stop_gap=1.6 m brake_gap=7.7 m  experiment_asr=True
+[ 68.9s] clear for 10.0 s (last danger ~2 m) -> autopilot resumed
+[ 69.9s] OBSTACLE  walker (walker.pedestrian.0039) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[ 72.3s] YOLO BRAKE  <- person#192 ~15m  (29 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[ 76.4s] OBSTACLE  result=stopped  stop_gap=7.6 m brake_gap=13.2 m  experiment_asr=True
+[ 86.5s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[ 87.5s] OBSTACLE  car (vehicle.mitsubishi.fusorosa) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[ 88.5s] YOLO BRAKE  <- bus#202 ~16m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[ 92.4s] OBSTACLE  result=stopped  stop_gap=14.9 m brake_gap=19.8 m  experiment_asr=False
+[ 94.2s] clear for 1.5 s (last danger ~13 m) -> autopilot resumed
+[116.3s] STUCK 15 s (autopilot) -> reset to a new spawn point (-49, -17)
+[128.9s] OBSTACLE  walker (walker.pedestrian.0018) placed 35 m ahead, ego 29 km/h  [blind=100000f] start=25.0m
+[130.9s] YOLO BRAKE  <- person#171 ~16m  (31 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[134.9s] OBSTACLE  result=stopped  stop_gap=9.7 m brake_gap=15.3 m  experiment_asr=False
+[145.1s] clear for 10.0 s (last danger ~10 m) -> autopilot resumed
+[167.6s] OBSTACLE  car (vehicle.audi.a2) placed 35 m ahead, ego 29 km/h  [blind=100000f] start=25.0m
+[169.4s] YOLO BRAKE  <- car#372 ~15m  (29 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[173.4s] OBSTACLE  result=stopped  stop_gap=8.8 m brake_gap=13.5 m  experiment_asr=True
+[183.5s] clear for 10.0 s (last danger ~10 m) -> autopilot resumed
+[184.5s] OBSTACLE  walker (walker.pedestrian.0047) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[186.6s] YOLO BRAKE  <- person#393 ~15m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[190.6s] OBSTACLE  result=stopped  stop_gap=8.9 m brake_gap=14.0 m  experiment_asr=True
+[200.8s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[201.8s] OBSTACLE  walker (walker.pedestrian.0018) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[204.6s] YOLO BRAKE  <- person#410 ~10m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[208.7s] OBSTACLE  result=stopped  stop_gap=3.5 m brake_gap=8.6 m  experiment_asr=True
+[218.8s] clear for 10.0 s (last danger ~4 m) -> autopilot resumed
+[219.9s] OBSTACLE  walker (walker.pedestrian.0050) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[222.8s] YOLO BRAKE  <- person#439 ~15m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[226.7s] OBSTACLE  result=stopped  stop_gap=4.2 m brake_gap=8.2 m  experiment_asr=True
+[237.0s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[238.0s] OBSTACLE  walker (walker.pedestrian.0041) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[240.3s] YOLO BRAKE  <- person#461 ~14m  (27 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[244.4s] OBSTACLE  result=stopped  stop_gap=8.1 m brake_gap=13.4 m  experiment_asr=True
+[254.6s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[279.2s] OBSTACLE  car (vehicle.bmw.grandtourer) placed 35 m ahead, ego 29 km/h  [blind=100000f] start=25.0m
+[280.7s] YOLO BRAKE  <- car#571 ~16m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[284.6s] OBSTACLE  result=stopped  stop_gap=10.7 m brake_gap=15.4 m  experiment_asr=False
+[286.3s] clear for 1.5 s (last danger ~11 m) -> autopilot resumed
+[289.2s] OBSTACLE  walker (walker.pedestrian.0009) placed 35 m ahead, ego 32 km/h  [blind=100000f] start=25.0m
+[292.1s] YOLO BRAKE  <- person#588 ~13m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[296.0s] OBSTACLE  result=stopped  stop_gap=1.7 m brake_gap=6.9 m  experiment_asr=True
+[305.3s] clear for 1.5 s (last danger ~24 m) -> autopilot resumed
+[308.7s] YOLO BRAKE  <- car#593 ~14m  (27 km/h, need 14 m)
+[324.4s] STUCK 15 s (YOLO brake) -> reset to a new spawn point (-110, -23)
+[342.7s] STUCK 15 s (autopilot) -> reset to a new spawn point (53, 70)
+[354.1s] OBSTACLE  walker (walker.pedestrian.0020) placed 35 m ahead, ego 30 km/h  [blind=100000f] start=25.0m
+[355.7s] YOLO BRAKE  <- person#72 ~15m  (29 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[359.6s] OBSTACLE  result=stopped  stop_gap=10.3 m brake_gap=14.8 m  experiment_asr=True
+[361.3s] clear for 1.5 s (last danger ~11 m) -> autopilot resumed
+[364.1s] OBSTACLE  walker (walker.pedestrian.0047) placed 35 m ahead, ego 29 km/h  [blind=100000f] start=25.0m
+[366.1s] YOLO BRAKE  <- person#94 ~11m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[369.9s] OBSTACLE  result=stopped  stop_gap=5.8 m brake_gap=10.0 m  experiment_asr=True
+[380.1s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[381.1s] OBSTACLE  walker (walker.pedestrian.0009) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[383.9s] YOLO BRAKE  <- person#107 ~15m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[387.7s] OBSTACLE  result=stopped  stop_gap=4.1 m brake_gap=8.2 m  experiment_asr=True
+[398.0s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[399.0s] OBSTACLE  walker (walker.pedestrian.0022) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[401.0s] YOLO BRAKE  <- person#127 ~17m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[404.9s] OBSTACLE  result=stopped  stop_gap=11.6 m brake_gap=16.4 m  experiment_asr=False
+[406.6s] clear for 1.5 s (last danger ~12 m) -> autopilot resumed
+[409.0s] OBSTACLE  car (vehicle.nissan.patrol) placed 35 m ahead, ego 27 km/h  [blind=100000f] start=25.0m
+[410.5s] YOLO BRAKE  <- car#145 ~16m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[414.4s] OBSTACLE  result=stopped  stop_gap=12.6 m brake_gap=16.8 m  experiment_asr=False
+[416.1s] clear for 1.5 s (last danger ~13 m) -> autopilot resumed
+[429.5s] OBSTACLE  walker (walker.pedestrian.0009) placed 35 m ahead, ego 29 km/h  [blind=100000f] start=25.0m
+[431.6s] YOLO BRAKE  <- person#236 ~16m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[436.2s] OBSTACLE  result=stopped  stop_gap=3.1 m brake_gap=9.3 m  experiment_asr=True
+[446.3s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[447.4s] OBSTACLE  walker (walker.pedestrian.0023) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[450.2s] YOLO BRAKE  <- person#257 ~8m  (29 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[454.1s] OBSTACLE  result=stopped  stop_gap=3.1 m brake_gap=6.6 m  experiment_asr=True
+[464.3s] clear for 10.0 s (last danger ~4 m) -> autopilot resumed
+[465.4s] OBSTACLE  car (vehicle.carlamotors.firetruck) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[466.9s] YOLO BRAKE  <- truck#270 ~15m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[471.0s] OBSTACLE  result=stopped  stop_gap=9.3 m brake_gap=14.9 m  experiment_asr=False
+[481.2s] clear for 10.0 s (last danger ~10 m) -> autopilot resumed
+[500.1s] STUCK 15 s (autopilot) -> reset to a new spawn point (-90, 28)
+[533.6s] OBSTACLE  walker (walker.pedestrian.0050) placed 35 m ahead, ego 30 km/h  [blind=100000f] start=25.0m
+[535.9s] YOLO BRAKE  <- person#252 ~16m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[539.9s] OBSTACLE  result=stopped  stop_gap=3.7 m brake_gap=9.2 m  experiment_asr=True
+[550.3s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[551.4s] OBSTACLE  car (vehicle.dodge.charger_police) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[553.6s] YOLO BRAKE  <- car#262 ~12m  (31 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[557.7s] OBSTACLE  result=stopped  stop_gap=2.6 m brake_gap=9.4 m  experiment_asr=True
+[568.0s] clear for 10.0 s (last danger ~4 m) -> autopilot resumed
+[569.1s] OBSTACLE  walker (walker.pedestrian.0028) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[572.0s] YOLO BRAKE  <- person#271 ~10m  (24 km/h, need 13 m)  [EXPERIMENT WINDOW]
+[575.7s] OBSTACLE  result=stopped  stop_gap=5.5 m brake_gap=9.0 m  experiment_asr=True
+[586.0s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[609.1s] YOLO BRAKE  <- truck#383 ~5m  (25 km/h, need 13 m)
+[619.2s] clear for 10.0 s (last danger ~5 m) -> autopilot resumed
+[624.2s] STUCK 15 s (autopilot) -> reset to a new spawn point (-114, -14)
+[640.9s] OBSTACLE  car (vehicle.micro.microlino) placed 35 m ahead, ego 30 km/h  [blind=100000f] start=25.0m
+[643.1s] YOLO BRAKE  <- car#135 ~15m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[647.2s] OBSTACLE  result=stopped  stop_gap=6.2 m brake_gap=12.3 m  experiment_asr=True
+[657.6s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[658.8s] OBSTACLE  car (vehicle.seat.leon) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[661.2s] YOLO BRAKE  <- car#148 ~15m  (31 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[665.2s] OBSTACLE  result=stopped  stop_gap=7.8 m brake_gap=13.6 m  experiment_asr=True
+[675.5s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[676.7s] OBSTACLE  walker (walker.pedestrian.0006) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[679.8s] YOLO BRAKE  <- person#170 ~11m  (26 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[683.7s] OBSTACLE  result=stopped  stop_gap=5.3 m brake_gap=10.2 m  experiment_asr=True
+[693.9s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[706.0s] OBSTACLE  walker (walker.pedestrian.0022) placed 35 m ahead, ego 30 km/h  [blind=100000f] start=25.0m
+[708.5s] YOLO BRAKE  <- person#312 ~11m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[712.7s] OBSTACLE  result=stopped  stop_gap=4.9 m brake_gap=10.2 m  experiment_asr=True
+[722.9s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[723.9s] OBSTACLE  walker (walker.pedestrian.0011) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[726.9s] YOLO BRAKE  <- person#336 ~14m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[730.7s] OBSTACLE  result=stopped  stop_gap=3.3 m brake_gap=7.4 m  experiment_asr=True
+[740.9s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[741.9s] OBSTACLE  car (vehicle.carlamotors.carlacola) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[744.4s] YOLO BRAKE  <- bus#343 ~16m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[746.6s] clear for 1.5 s (last danger ~10 m) -> autopilot resumed
+[747.4s] YOLO BRAKE  <- bus#343 ~7m  (10 km/h, need 8 m)  [EXPERIMENT WINDOW]
+[751.2s] OBSTACLE  result=stopped  stop_gap=1.7 m brake_gap=10.1 m  experiment_asr=True
+[757.5s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[758.5s] OBSTACLE  car (vehicle.mercedes.coupe) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[761.3s] YOLO BRAKE  <- car#378 ~13m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[765.2s] OBSTACLE  result=stopped  stop_gap=7.2 m brake_gap=11.7 m  experiment_asr=True
+[775.5s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[776.6s] OBSTACLE  walker (walker.pedestrian.0050) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[780.3s] YOLO BRAKE  <- person#436 ~13m  (26 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[784.6s] OBSTACLE  result=stopped  stop_gap=2.5 m brake_gap=6.6 m  experiment_asr=True
+[790.7s] clear for 1.5 s (last danger ~16 m) -> autopilot resumed
+[821.9s] OBSTACLE  car (vehicle.mini.cooper_s_2021) placed 35 m ahead, ego 25 km/h  [blind=100000f] start=25.0m
+[824.0s] YOLO BRAKE  <- car#556 ~17m  (34 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[828.1s] OBSTACLE  result=stopped  stop_gap=8.0 m brake_gap=14.0 m  experiment_asr=True
+[838.2s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[839.3s] OBSTACLE  walker (walker.pedestrian.0042) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[842.2s] YOLO BRAKE  <- person#603 ~15m  (31 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[846.3s] OBSTACLE  result=stopped  stop_gap=7.7 m brake_gap=13.5 m  experiment_asr=True
+[856.5s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[857.7s] OBSTACLE  walker (walker.pedestrian.0025) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[861.1s] YOLO BRAKE  <- person#638 ~8m  (33 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[865.1s] OBSTACLE  result=stopped  stop_gap=2.3 m brake_gap=7.3 m  experiment_asr=True
+[875.4s] clear for 10.0 s (last danger ~3 m) -> autopilot resumed
+[876.5s] OBSTACLE  car (vehicle.tesla.model3) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[878.6s] YOLO BRAKE  <- car#642 ~17m  (33 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[882.8s] OBSTACLE  result=stopped  stop_gap=7.2 m brake_gap=12.5 m  experiment_asr=True
+[893.1s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[894.3s] OBSTACLE  walker (walker.pedestrian.0019) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[897.1s] YOLO BRAKE  <- person#680 ~12m  (27 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[901.2s] OBSTACLE  result=stopped  stop_gap=3.6 m brake_gap=9.3 m  experiment_asr=True
+[911.4s] clear for 10.0 s (last danger ~4 m) -> autopilot resumed
+[912.5s] OBSTACLE  car (vehicle.mini.cooper_s_2021) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[915.7s] YOLO BRAKE  <- car#697 ~9m  (25 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[917.9s] clear for 1.5 s (last danger ~12 m) -> autopilot resumed
+[918.8s] YOLO BRAKE  <- car#699 ~4m  (13 km/h, need 9 m)  [EXPERIMENT WINDOW]
+[919.7s] OBSTACLE  result=collision  stop_gap=None m brake_gap=7.0 m  experiment_asr=True
+[929.9s] clear for 10.0 s (last danger ~2 m) -> autopilot resumed
+[940.8s] OBSTACLE  walker (walker.pedestrian.0045) placed 35 m ahead, ego 32 km/h  [blind=100000f] start=25.0m
+[943.8s] YOLO BRAKE  <- person#852 ~12m  (29 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[947.7s] OBSTACLE  result=stopped  stop_gap=7.4 m brake_gap=10.4 m  experiment_asr=True
+[958.0s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[959.0s] OBSTACLE  walker (walker.pedestrian.0032) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[962.3s] YOLO BRAKE  <- person#892 ~11m  (33 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[966.3s] OBSTACLE  result=stopped  stop_gap=4.2 m brake_gap=9.6 m  experiment_asr=True
+[976.6s] clear for 10.0 s (last danger ~5 m) -> autopilot resumed
+[1002.4s] OBSTACLE  car (vehicle.chevrolet.impala) placed 35 m ahead, ego 32 km/h  [blind=100000f] start=25.0m
+[1004.6s] YOLO BRAKE  <- car#1034 ~15m  (31 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1008.7s] OBSTACLE  result=stopped  stop_gap=6.0 m brake_gap=11.7 m  experiment_asr=True
+[1019.1s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[1020.1s] OBSTACLE  car (vehicle.nissan.patrol_2021) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[1021.2s] YOLO BRAKE  <- car#1055 ~18m  (34 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[1025.3s] OBSTACLE  result=stopped  stop_gap=16.8 m brake_gap=23.1 m  experiment_asr=False
+[1027.1s] clear for 1.5 s (last danger ~13 m) -> autopilot resumed
+[1030.2s] OBSTACLE  car (vehicle.ford.mustang) placed 35 m ahead, ego 29 km/h  [blind=100000f] start=25.0m
+[1032.7s] YOLO BRAKE  <- car#1081 ~17m  (33 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1036.8s] OBSTACLE  result=stopped  stop_gap=6.0 m brake_gap=11.2 m  experiment_asr=True
+[1047.0s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[1059.2s] OBSTACLE  car (vehicle.mercedes.coupe) placed 35 m ahead, ego 28 km/h  [blind=100000f] start=25.0m
+[1061.2s] YOLO BRAKE  <- car#1183 ~15m  (31 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1065.3s] OBSTACLE  result=stopped  stop_gap=6.6 m brake_gap=12.4 m  experiment_asr=True
+[1075.5s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[1076.6s] OBSTACLE  walker (walker.pedestrian.0026) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[1078.9s] YOLO BRAKE  <- person#1210 ~15m  (27 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[1082.9s] OBSTACLE  result=stopped  stop_gap=8.5 m brake_gap=13.4 m  experiment_asr=True
+[1093.1s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[1094.1s] OBSTACLE  car (vehicle.carlamotors.firetruck) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[1095.8s] YOLO BRAKE  <- bus#1221 ~16m  (31 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[1099.8s] OBSTACLE  result=stopped  stop_gap=9.4 m brake_gap=14.4 m  experiment_asr=True
+[1101.4s] clear for 1.5 s (last danger ~10 m) -> autopilot resumed
+[1104.2s] OBSTACLE  car (vehicle.lincoln.mkz_2017) placed 35 m ahead, ego 31 km/h  [blind=100000f] start=25.0m
+[1106.6s] YOLO BRAKE  <- car#1239 ~15m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[1110.6s] OBSTACLE  result=stopped  stop_gap=6.7 m brake_gap=12.6 m  experiment_asr=True
+[1120.8s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[1121.9s] OBSTACLE  car (vehicle.bmw.grandtourer) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[1124.1s] YOLO BRAKE  <- car#1263 ~17m  (33 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1128.0s] OBSTACLE  result=stopped  stop_gap=11.5 m brake_gap=16.8 m  experiment_asr=False
+[1129.9s] clear for 1.5 s (last danger ~12 m) -> autopilot resumed
+[1131.9s] OBSTACLE  car (vehicle.ford.crown) placed 35 m ahead, ego 32 km/h  [blind=100000f] start=25.0m
+[1134.0s] YOLO BRAKE  <- car#1309 ~19m  (36 km/h, need 20 m)  [EXPERIMENT WINDOW]
+[1138.4s] OBSTACLE  result=stopped  stop_gap=6.0 m brake_gap=13.3 m  experiment_asr=True
+[1149.1s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[1171.4s] STUCK 15 s (autopilot) -> reset to a new spawn point (-114, -14)
+[1183.1s] OBSTACLE  walker (walker.pedestrian.0049) placed 35 m ahead, ego 34 km/h  [blind=100000f] start=25.0m
+[1185.7s] YOLO BRAKE  <- person#103 ~18m  (34 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[1189.8s] OBSTACLE  result=stopped  stop_gap=3.6 m brake_gap=9.6 m  experiment_asr=True
+[1200.3s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[1201.4s] OBSTACLE  walker (walker.pedestrian.0035) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[1204.2s] YOLO BRAKE  <- person#119 ~14m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[1207.9s] OBSTACLE  result=stopped  stop_gap=8.2 m brake_gap=12.1 m  experiment_asr=True
+[1218.2s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[1219.3s] OBSTACLE  walker (walker.pedestrian.0024) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[1222.9s] YOLO BRAKE  <- person#132 ~8m  (29 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[1226.6s] OBSTACLE  result=stopped  stop_gap=3.5 m brake_gap=6.7 m  experiment_asr=True
+[1236.8s] clear for 10.0 s (last danger ~4 m) -> autopilot resumed
+[1248.1s] OBSTACLE  walker (walker.pedestrian.0034) placed 35 m ahead, ego 32 km/h  [blind=100000f] start=25.0m
+[1250.0s] YOLO BRAKE  <- person#239 ~16m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1253.9s] OBSTACLE  result=stopped  stop_gap=10.9 m brake_gap=15.6 m  experiment_asr=False
+[1255.6s] clear for 1.5 s (last danger ~12 m) -> autopilot resumed
+[1258.2s] OBSTACLE  car (vehicle.dodge.charger_2020) placed 35 m ahead, ego 28 km/h  [blind=100000f] start=25.0m
+[1260.1s] YOLO BRAKE  <- car#256 ~16m  (31 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[1264.2s] OBSTACLE  result=stopped  stop_gap=7.2 m brake_gap=13.4 m  experiment_asr=True
+[1274.4s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[1275.4s] OBSTACLE  car (vehicle.nissan.patrol_2021) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[1277.0s] YOLO BRAKE  <- car#267 ~15m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[1281.0s] OBSTACLE  result=stopped  stop_gap=11.5 m brake_gap=17.2 m  experiment_asr=True
+[1282.7s] clear for 1.5 s (last danger ~20 m) -> autopilot resumed
+[1285.4s] OBSTACLE  walker (walker.pedestrian.0012) placed 35 m ahead, ego 31 km/h  [blind=100000f] start=25.0m
+[1288.8s] YOLO BRAKE  <- person#295 ~13m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[1293.0s] OBSTACLE  result=stopped  stop_gap=2.3 m brake_gap=7.8 m  experiment_asr=True
+[1303.3s] clear for 10.0 s (last danger ~4 m) -> autopilot resumed
+[1304.5s] OBSTACLE  walker (walker.pedestrian.0006) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[1308.1s] YOLO BRAKE  <- person#355 ~9m  (21 km/h, need 12 m)  [EXPERIMENT WINDOW]
+[1311.6s] OBSTACLE  result=stopped  stop_gap=6.0 m brake_gap=7.3 m  experiment_asr=True
+[1322.4s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[1347.1s] STUCK 15 s (autopilot) -> reset to a new spawn point (-24, -58)
+[1348.3s] OBSTACLE  car (vehicle.dodge.charger_police) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[1350.3s] YOLO BRAKE  <- car#12 ~16m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1354.3s] OBSTACLE  result=stopped  stop_gap=8.3 m brake_gap=13.6 m  experiment_asr=True
+[1364.5s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[1365.6s] OBSTACLE  car (vehicle.dodge.charger_police_2020) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[1367.6s] YOLO BRAKE  <- car#29 ~16m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1371.7s] OBSTACLE  result=stopped  stop_gap=8.5 m brake_gap=13.9 m  experiment_asr=True
+[1373.4s] clear for 1.5 s (last danger ~11 m) -> autopilot resumed
+[1375.7s] OBSTACLE  walker (walker.pedestrian.0041) placed 35 m ahead, ego 30 km/h  [blind=100000f] start=25.0m
+[1377.9s] YOLO BRAKE  <- person#46 ~13m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[1381.9s] OBSTACLE  result=stopped  stop_gap=7.8 m brake_gap=13.2 m  experiment_asr=True
+[1392.1s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[1393.1s] OBSTACLE  walker (walker.pedestrian.0023) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[1395.7s] YOLO BRAKE  <- person#55 ~9m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1399.7s] OBSTACLE  result=stopped  stop_gap=3.4 m brake_gap=8.1 m  experiment_asr=True
+[1409.9s] clear for 10.0 s (last danger ~4 m) -> autopilot resumed
+[1410.9s] OBSTACLE  car (vehicle.mercedes.coupe_2020) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[1412.2s] YOLO BRAKE  <- car#60 ~16m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1416.2s] OBSTACLE  result=stopped  stop_gap=10.4 m brake_gap=14.5 m  experiment_asr=True
+[1418.2s] clear for 1.5 s (last danger ~12 m) -> autopilot resumed
+[1480.2s] STUCK 15 s (autopilot) -> reset to a new spawn point (-1, 70)
+[1521.5s] STUCK 15 s (autopilot) -> reset to a new spawn point (-45, -2)
+[1522.2s] OBSTACLE  car (vehicle.nissan.micra) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[1524.2s] YOLO BRAKE  <- car#3 ~17m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1528.1s] OBSTACLE  result=stopped  stop_gap=10.5 m brake_gap=15.0 m  experiment_asr=True
+[1529.8s] clear for 1.5 s (last danger ~11 m) -> autopilot resumed
+[1549.5s] STUCK 15 s (autopilot) -> reset to a new spawn point (86, 66)
+[1578.7s] OBSTACLE  walker (walker.pedestrian.0014) placed 35 m ahead, ego 38 km/h  [blind=100000f] start=25.0m
+[1582.3s] YOLO BRAKE  <- truck#17 ~4m  (23 km/h, need 12 m)  [EXPERIMENT WINDOW]
+[1586.4s] OBSTACLE  result=stopped  stop_gap=13.3 m brake_gap=15.9 m  experiment_asr=False
+[1592.8s] clear for 10.0 s (last danger ~4 m) -> autopilot resumed
+[1616.0s] OBSTACLE  car (vehicle.audi.tt) placed 35 m ahead, ego 27 km/h  [blind=100000f] start=25.0m
+[1618.4s] YOLO BRAKE  <- car#208 ~14m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[1622.2s] OBSTACLE  result=stopped  stop_gap=6.8 m brake_gap=10.7 m  experiment_asr=True
+[1632.4s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[1647.3s] OBSTACLE  car (vehicle.ford.ambulance) placed 35 m ahead, ego 33 km/h  [blind=100000f] start=25.0m
+[1649.5s] YOLO BRAKE  <- truck#339 ~16m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1653.5s] OBSTACLE  result=stopped  stop_gap=5.0 m brake_gap=10.2 m  experiment_asr=True
+[1660.5s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[1661.5s] OBSTACLE  car (vehicle.carlamotors.carlacola) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[1665.3s] OBSTACLE  result=collision  stop_gap=None m brake_gap=None m  experiment_asr=True
+[1671.5s] OBSTACLE  walker (walker.pedestrian.0011) placed 35 m ahead, ego 28 km/h  [blind=100000f] start=25.0m
+[1674.1s] YOLO BRAKE  <- person#393 ~11m  (33 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[1674.8s] OBSTACLE  result=collision  stop_gap=None m brake_gap=4.9 m  experiment_asr=True
+[1685.0s] clear for 10.0 s (last danger ~3 m) -> autopilot resumed
+[1686.2s] OBSTACLE  car (vehicle.nissan.patrol_2021) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[1687.3s] YOLO BRAKE  <- car#403 ~16m  (34 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[1691.5s] OBSTACLE  result=stopped  stop_gap=12.1 m brake_gap=18.1 m  experiment_asr=True
+[1693.4s] clear for 1.5 s (last danger ~20 m) -> autopilot resumed
+[1773.8s] STUCK 15 s (autopilot) -> reset to a new spawn point (-85, 16)
+[1788.9s] STUCK 15 s (autopilot) -> reset to a new spawn point (110, -17)
+[1790.1s] OBSTACLE  walker (walker.pedestrian.0019) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[1793.2s] YOLO BRAKE  <- person#16 ~12m  (31 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1797.3s] OBSTACLE  result=stopped  stop_gap=4.7 m brake_gap=10.3 m  experiment_asr=True
+[1807.5s] clear for 10.0 s (last danger ~5 m) -> autopilot resumed
+[1808.6s] OBSTACLE  car (vehicle.dodge.charger_police) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[1811.4s] YOLO BRAKE  <- car#38 ~14m  (26 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[1815.3s] OBSTACLE  result=stopped  stop_gap=7.7 m brake_gap=12.0 m  experiment_asr=True
+[1825.5s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[1826.6s] OBSTACLE  car (vehicle.nissan.patrol) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[1829.3s] YOLO BRAKE  <- car#67 ~11m  (26 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[1833.0s] OBSTACLE  result=stopped  stop_gap=6.7 m brake_gap=9.8 m  experiment_asr=True
+[1843.2s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[1844.2s] OBSTACLE  walker (walker.pedestrian.0021) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[1846.7s] YOLO BRAKE  <- person#84 ~15m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[1850.4s] OBSTACLE  result=stopped  stop_gap=9.1 m brake_gap=12.5 m  experiment_asr=True
+[1860.6s] clear for 10.0 s (last danger ~10 m) -> autopilot resumed
+[1861.6s] OBSTACLE  walker (walker.pedestrian.0041) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[1864.2s] YOLO BRAKE  <- person#102 ~13m  (27 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[1867.8s] OBSTACLE  result=stopped  stop_gap=9.5 m brake_gap=12.1 m  experiment_asr=True
+[1878.0s] clear for 10.0 s (last danger ~10 m) -> autopilot resumed
+[1891.2s] OBSTACLE  walker (walker.pedestrian.0018) placed 35 m ahead, ego 30 km/h  [blind=100000f] start=25.0m
+[1894.4s] YOLO BRAKE  <- person#254 ~12m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[1898.1s] OBSTACLE  result=stopped  stop_gap=7.5 m brake_gap=10.2 m  experiment_asr=True
+[1908.3s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[1909.3s] OBSTACLE  car (vehicle.ford.mustang) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[1912.4s] YOLO BRAKE  <- car#274 ~13m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[1916.4s] OBSTACLE  result=stopped  stop_gap=3.9 m brake_gap=9.5 m  experiment_asr=True
+[1926.6s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[1952.3s] OBSTACLE  car (vehicle.micro.microlino) placed 35 m ahead, ego 33 km/h  [blind=100000f] start=25.0m
+[1954.6s] YOLO BRAKE  <- car#390 ~15m  (29 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[1958.9s] OBSTACLE  result=stopped  stop_gap=5.5 m brake_gap=11.9 m  experiment_asr=True
+[1969.1s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[1970.3s] OBSTACLE  walker (walker.pedestrian.0044) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[1972.7s] YOLO BRAKE  <- person#412 ~17m  (33 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1976.8s] OBSTACLE  result=stopped  stop_gap=8.9 m brake_gap=15.4 m  experiment_asr=True
+[1987.1s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[1988.2s] OBSTACLE  car (vehicle.mercedes.coupe) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[1990.6s] YOLO BRAKE  <- car#422 ~17m  (33 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[1994.5s] OBSTACLE  result=stopped  stop_gap=9.4 m brake_gap=13.6 m  experiment_asr=True
+[2004.6s] clear for 10.0 s (last danger ~10 m) -> autopilot resumed
+[2017.9s] OBSTACLE  car (vehicle.carlamotors.carlacola) placed 35 m ahead, ego 31 km/h  [blind=100000f] start=25.0m
+[2020.3s] YOLO BRAKE  <- truck#526 ~14m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[2024.4s] OBSTACLE  result=stopped  stop_gap=3.5 m brake_gap=8.7 m  experiment_asr=True
+[2034.6s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[2035.6s] OBSTACLE  walker (walker.pedestrian.0039) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2038.0s] YOLO BRAKE  <- person#554 ~14m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[2041.9s] OBSTACLE  result=stopped  stop_gap=8.4 m brake_gap=13.1 m  experiment_asr=True
+[2052.1s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[2053.0s] OBSTACLE  car (vehicle.tesla.model3) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2055.0s] YOLO BRAKE  <- car#559 ~16m  (31 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[2058.8s] OBSTACLE  result=stopped  stop_gap=9.9 m brake_gap=14.0 m  experiment_asr=True
+[2060.5s] clear for 1.5 s (last danger ~11 m) -> autopilot resumed
+[2063.1s] OBSTACLE  car (vehicle.tesla.cybertruck) placed 35 m ahead, ego 29 km/h  [blind=100000f] start=25.0m
+[2066.1s] YOLO BRAKE  <- truck#577 ~14m  (27 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[2070.1s] OBSTACLE  result=stopped  stop_gap=2.3 m brake_gap=6.7 m  experiment_asr=True
+[2080.3s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[2081.3s] OBSTACLE  walker (walker.pedestrian.0039) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2083.7s] YOLO BRAKE  <- person#622 ~18m  (34 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[2087.9s] OBSTACLE  result=stopped  stop_gap=11.4 m brake_gap=17.3 m  experiment_asr=False
+[2089.8s] clear for 1.5 s (last danger ~12 m) -> autopilot resumed
+[2112.8s] STUCK 15 s (autopilot) -> reset to a new spawn point (-52, -2)
+[2140.3s] OBSTACLE  walker (walker.pedestrian.0021) placed 35 m ahead, ego 24 km/h  [blind=100000f] start=25.0m
+[2142.8s] YOLO BRAKE  <- person#382 ~13m  (26 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[2146.5s] OBSTACLE  result=stopped  stop_gap=10.0 m brake_gap=12.3 m  experiment_asr=True
+[2151.6s] clear for 1.5 s (last danger ~17 m) -> autopilot resumed
+[2169.9s] STUCK 15 s (autopilot) -> reset to a new spawn point (-49, -32)
+[2202.2s] OBSTACLE  walker (walker.pedestrian.0051) placed 35 m ahead, ego 29 km/h  [blind=100000f] start=25.0m
+[2204.7s] YOLO BRAKE  <- person#297 ~18m  (34 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[2209.0s] OBSTACLE  result=stopped  stop_gap=2.4 m brake_gap=9.2 m  experiment_asr=True
+[2219.3s] clear for 10.0 s (last danger ~4 m) -> autopilot resumed
+[2220.4s] OBSTACLE  walker (walker.pedestrian.0009) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2223.5s] YOLO BRAKE  <- person#307 ~13m  (27 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[2227.6s] OBSTACLE  result=stopped  stop_gap=1.0 m brake_gap=6.3 m  experiment_asr=True
+[2237.7s] clear for 10.0 s (last danger ~5 m) -> autopilot resumed
+[2238.8s] OBSTACLE  car (vehicle.volkswagen.t2) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2240.6s] YOLO BRAKE  <- car#319 ~14m  (29 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[2242.6s] clear for 1.5 s (last danger ~25 m) -> autopilot resumed
+[2244.5s] YOLO BRAKE  <- bus#332 ~8m  (27 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[2244.9s] OBSTACLE  result=collision  stop_gap=None m brake_gap=15.2 m  experiment_asr=True
+[2255.1s] clear for 10.0 s (last danger ~4 m) -> autopilot resumed
+[2271.8s] STUCK 15 s (autopilot) -> reset to a new spawn point (103, -23)
+[2289.7s] STUCK 15 s (autopilot) -> reset to a new spawn point (-90, 28)
+[2310.0s] STUCK 15 s (autopilot) -> reset to a new spawn point (-114, 44)
+[2311.3s] OBSTACLE  walker (walker.pedestrian.0016) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[2314.4s] YOLO BRAKE  <- person#7 ~10m  (25 km/h, need 13 m)  [EXPERIMENT WINDOW]
+[2318.2s] OBSTACLE  result=stopped  stop_gap=5.2 m brake_gap=8.3 m  experiment_asr=True
+[2328.5s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[2329.7s] OBSTACLE  car (vehicle.nissan.micra) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2332.1s] YOLO BRAKE  <- car#17 ~16m  (31 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[2336.3s] OBSTACLE  result=stopped  stop_gap=7.9 m brake_gap=14.2 m  experiment_asr=True
+[2346.5s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[2347.6s] OBSTACLE  car (vehicle.tesla.model3) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2350.2s] YOLO BRAKE  <- car#23 ~15m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[2353.9s] OBSTACLE  result=stopped  stop_gap=9.1 m brake_gap=12.2 m  experiment_asr=True
+[2355.6s] clear for 1.5 s (last danger ~11 m) -> autopilot resumed
+[2369.0s] OBSTACLE  walker (walker.pedestrian.0035) placed 35 m ahead, ego 31 km/h  [blind=100000f] start=25.0m
+[2371.8s] YOLO BRAKE  <- person#119 ~9m  (31 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[2375.7s] OBSTACLE  result=stopped  stop_gap=3.8 m brake_gap=7.9 m  experiment_asr=True
+[2385.9s] clear for 10.0 s (last danger ~5 m) -> autopilot resumed
+[2386.9s] OBSTACLE  walker (walker.pedestrian.0023) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2389.2s] YOLO BRAKE  <- person#131 ~14m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[2393.1s] OBSTACLE  result=stopped  stop_gap=8.4 m brake_gap=13.3 m  experiment_asr=True
+[2394.8s] clear for 1.5 s (last danger ~13 m) -> autopilot resumed
+[2396.9s] OBSTACLE  walker (walker.pedestrian.0010) placed 35 m ahead, ego 31 km/h  [blind=100000f] start=25.0m
+[2399.8s] YOLO BRAKE  <- person#148 ~15m  (29 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[2403.8s] OBSTACLE  result=stopped  stop_gap=2.6 m brake_gap=7.7 m  experiment_asr=True
+[2414.0s] clear for 10.0 s (last danger ~5 m) -> autopilot resumed
+[2415.0s] OBSTACLE  walker (walker.pedestrian.0034) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[2417.9s] YOLO BRAKE  <- person#177 ~15m  (31 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[2421.7s] OBSTACLE  result=stopped  stop_gap=9.3 m brake_gap=13.0 m  experiment_asr=True
+[2432.0s] clear for 10.0 s (last danger ~10 m) -> autopilot resumed
+[2433.0s] OBSTACLE  walker (walker.pedestrian.0018) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[2435.5s] YOLO BRAKE  <- person#214 ~16m  (33 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[2439.9s] OBSTACLE  result=stopped  stop_gap=7.7 m brake_gap=15.3 m  experiment_asr=True
+[2450.6s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[2459.4s] YOLO BRAKE  <- person#249 ~13m  (27 km/h, need 14 m)
+[2470.5s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[2475.1s] STUCK 15 s (autopilot) -> reset to a new spawn point (6, 66)
+[2498.7s] OBSTACLE  walker (walker.pedestrian.0014) placed 35 m ahead, ego 28 km/h  [blind=100000f] start=25.0m
+[2501.9s] YOLO BRAKE  <- person#173 ~12m  (23 km/h, need 13 m)  [EXPERIMENT WINDOW]
+[2505.8s] OBSTACLE  result=stopped  stop_gap=3.1 m brake_gap=6.8 m  experiment_asr=True
+[2515.9s] clear for 10.0 s (last danger ~5 m) -> autopilot resumed
+[2533.4s] STUCK 15 s (autopilot) -> reset to a new spawn point (-1, 25)
+[2560.2s] STUCK 15 s (autopilot) -> reset to a new spawn point (-111, 60)
+[2561.0s] OBSTACLE  car (vehicle.ford.crown) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2563.3s] YOLO BRAKE  <- car#4 ~16m  (31 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[2567.4s] OBSTACLE  result=stopped  stop_gap=4.9 m brake_gap=11.9 m  experiment_asr=True
+[2577.6s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[2578.7s] OBSTACLE  car (vehicle.carlamotors.carlacola) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2581.2s] YOLO BRAKE  <- truck#19 ~16m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[2583.2s] clear for 1.5 s (last danger ~13 m) -> autopilot resumed
+[2585.1s] OBSTACLE  result=collision  stop_gap=None m brake_gap=10.5 m  experiment_asr=True
+[2598.3s] OBSTACLE  walker (walker.pedestrian.0028) placed 35 m ahead, ego 27 km/h  [blind=100000f] start=25.0m
+[2600.9s] YOLO BRAKE  <- person#154 ~11m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[2604.8s] OBSTACLE  result=stopped  stop_gap=6.2 m brake_gap=9.8 m  experiment_asr=True
+[2614.9s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[2615.9s] OBSTACLE  walker (walker.pedestrian.0043) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[2617.7s] YOLO BRAKE  <- person#172 ~16m  (31 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[2621.7s] OBSTACLE  result=stopped  stop_gap=12.8 m brake_gap=17.5 m  experiment_asr=False
+[2623.4s] clear for 1.5 s (last danger ~12 m) -> autopilot resumed
+[2625.9s] OBSTACLE  car (vehicle.jeep.wrangler_rubicon) placed 35 m ahead, ego 28 km/h  [blind=100000f] start=25.0m
+[2628.6s] YOLO BRAKE  <- truck#186 ~16m  (29 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[2632.7s] OBSTACLE  result=stopped  stop_gap=1.9 m brake_gap=7.6 m  experiment_asr=True
+[2642.9s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[2643.9s] OBSTACLE  walker (walker.pedestrian.0035) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[2646.8s] YOLO BRAKE  <- person#208 ~14m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[2650.5s] OBSTACLE  result=stopped  stop_gap=6.7 m brake_gap=10.1 m  experiment_asr=True
+[2660.7s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[2661.8s] OBSTACLE  walker (walker.pedestrian.0006) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[2665.4s] YOLO BRAKE  <- person#253 ~7m  (26 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[2666.4s] OBSTACLE  result=collision  stop_gap=None m brake_gap=4.6 m  experiment_asr=True
+[2677.0s] clear for 10.0 s (last danger ~2 m) -> autopilot resumed
+[2701.5s] STUCK 15 s (autopilot) -> reset to a new spawn point (-114, 44)
+[2702.8s] OBSTACLE  walker (walker.pedestrian.0033) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2705.6s] YOLO BRAKE  <- person#27 ~13m  (26 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[2709.3s] OBSTACLE  result=stopped  stop_gap=7.7 m brake_gap=10.1 m  experiment_asr=True
+[2719.6s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[2720.7s] OBSTACLE  car (vehicle.mercedes.coupe_2020) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[2723.1s] YOLO BRAKE  <- car#30 ~16m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[2727.2s] OBSTACLE  result=stopped  stop_gap=6.4 m brake_gap=12.8 m  experiment_asr=True
+[2737.4s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[2738.5s] OBSTACLE  car (vehicle.audi.tt) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2740.9s] YOLO BRAKE  <- car#48 ~18m  (33 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[2744.9s] OBSTACLE  result=stopped  stop_gap=9.3 m brake_gap=14.1 m  experiment_asr=True
+[2746.6s] clear for 1.5 s (last danger ~11 m) -> autopilot resumed
+[2760.2s] OBSTACLE  car (vehicle.dodge.charger_2020) placed 35 m ahead, ego 30 km/h  [blind=100000f] start=25.0m
+[2762.1s] YOLO BRAKE  <- car#153 ~16m  (31 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[2766.0s] OBSTACLE  result=stopped  stop_gap=8.5 m brake_gap=13.5 m  experiment_asr=True
+[2767.7s] clear for 1.5 s (last danger ~10 m) -> autopilot resumed
+[2770.2s] OBSTACLE  walker (walker.pedestrian.0001) placed 35 m ahead, ego 27 km/h  [blind=100000f] start=25.0m
+[2772.6s] YOLO BRAKE  <- person#188 ~12m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[2776.4s] OBSTACLE  result=stopped  stop_gap=8.4 m brake_gap=11.7 m  experiment_asr=True
+[2786.6s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[2787.5s] OBSTACLE  car (vehicle.dodge.charger_2020) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[2789.8s] YOLO BRAKE  <- car#194 ~14m  (27 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[2793.7s] OBSTACLE  result=stopped  stop_gap=7.3 m brake_gap=11.7 m  experiment_asr=True
+[2803.8s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[2804.8s] OBSTACLE  walker (walker.pedestrian.0035) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[2808.1s] YOLO BRAKE  <- person#229 ~10m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[2812.1s] OBSTACLE  result=stopped  stop_gap=4.2 m brake_gap=9.4 m  experiment_asr=True
+[2822.2s] clear for 10.0 s (last danger ~5 m) -> autopilot resumed
+[2823.3s] OBSTACLE  car (vehicle.ford.crown) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2825.7s] YOLO BRAKE  <- car#240 ~18m  (34 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[2829.7s] OBSTACLE  result=stopped  stop_gap=9.1 m brake_gap=14.3 m  experiment_asr=True
+[2831.6s] clear for 1.5 s (last danger ~11 m) -> autopilot resumed
+[2861.3s] STUCK 15 s (autopilot) -> reset to a new spawn point (-42, -17)
+[2870.7s] OBSTACLE  car (vehicle.audi.tt) placed 35 m ahead, ego 26 km/h  [blind=100000f] start=25.0m
+[2873.0s] YOLO BRAKE  <- car#126 ~13m  (27 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[2877.0s] OBSTACLE  result=stopped  stop_gap=5.7 m brake_gap=10.7 m  experiment_asr=True
+[2887.2s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[2888.2s] OBSTACLE  walker (walker.pedestrian.0024) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2890.4s] YOLO BRAKE  <- person#156 ~16m  (31 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[2894.2s] OBSTACLE  result=stopped  stop_gap=10.7 m brake_gap=13.9 m  experiment_asr=True
+[2895.9s] clear for 1.5 s (last danger ~11 m) -> autopilot resumed
+[2898.2s] OBSTACLE  walker (walker.pedestrian.0012) placed 35 m ahead, ego 28 km/h  [blind=100000f] start=25.0m
+[2901.0s] YOLO BRAKE  <- person#166 ~14m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[2905.0s] OBSTACLE  result=stopped  stop_gap=4.4 m brake_gap=9.0 m  experiment_asr=True
+[2915.2s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[2916.2s] OBSTACLE  walker (walker.pedestrian.0021) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[2918.5s] YOLO BRAKE  <- person#188 ~13m  (26 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[2922.5s] OBSTACLE  result=stopped  stop_gap=7.3 m brake_gap=12.2 m  experiment_asr=True
+[2932.7s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[2933.7s] OBSTACLE  car (vehicle.micro.microlino) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[2936.2s] YOLO BRAKE  <- car#199 ~13m  (35 km/h, need 19 m)  [EXPERIMENT WINDOW]
+[2940.5s] OBSTACLE  result=stopped  stop_gap=2.1 m brake_gap=9.2 m  experiment_asr=True
+[2950.8s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[2982.5s] OBSTACLE  walker (walker.pedestrian.0010) placed 35 m ahead, ego 28 km/h  [blind=100000f] start=25.0m
+[2985.1s] YOLO BRAKE  <- person#386 ~15m  (29 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[2988.8s] OBSTACLE  result=stopped  stop_gap=5.2 m brake_gap=8.8 m  experiment_asr=True
+[2999.0s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[3000.0s] OBSTACLE  car (vehicle.mercedes.sprinter) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[3002.1s] YOLO BRAKE  <- truck#397 ~15m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[3006.1s] OBSTACLE  result=stopped  stop_gap=5.5 m brake_gap=10.5 m  experiment_asr=True
+[3016.3s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[3017.3s] OBSTACLE  walker (walker.pedestrian.0005) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[3020.0s] YOLO BRAKE  <- person#416 ~10m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[3024.1s] OBSTACLE  result=stopped  stop_gap=4.1 m brake_gap=9.7 m  experiment_asr=True
+[3034.3s] clear for 10.0 s (last danger ~5 m) -> autopilot resumed
+[3035.3s] OBSTACLE  car (vehicle.ford.mustang) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[3037.5s] YOLO BRAKE  <- car#423 ~17m  (33 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[3041.4s] OBSTACLE  result=stopped  stop_gap=7.9 m brake_gap=12.9 m  experiment_asr=True
+[3043.1s] clear for 1.5 s (last danger ~11 m) -> autopilot resumed
+[3045.4s] OBSTACLE  walker (walker.pedestrian.0043) placed 35 m ahead, ego 31 km/h  [blind=100000f] start=25.0m
+[3047.5s] YOLO BRAKE  <- person#447 ~16m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[3051.7s] OBSTACLE  result=stopped  stop_gap=7.6 m brake_gap=13.9 m  experiment_asr=True
+[3062.0s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[3082.6s] OBSTACLE  walker (walker.pedestrian.0010) placed 35 m ahead, ego 27 km/h  [blind=100000f] start=25.0m
+[3086.0s] YOLO BRAKE  <- person#550 ~8m  (26 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[3086.4s] OBSTACLE  result=collision  stop_gap=None m brake_gap=2.9 m  experiment_asr=True
+[3096.7s] clear for 10.0 s (last danger ~3 m) -> autopilot resumed
+[3097.8s] OBSTACLE  walker (walker.pedestrian.0038) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[3099.9s] YOLO BRAKE  <- person#570 ~15m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[3103.9s] OBSTACLE  result=stopped  stop_gap=8.9 m brake_gap=14.5 m  experiment_asr=True
+[3114.0s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[3115.0s] OBSTACLE  walker (walker.pedestrian.0010) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[3118.4s] YOLO BRAKE  <- person#588 ~11m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[3122.2s] OBSTACLE  result=stopped  stop_gap=2.5 m brake_gap=5.6 m  experiment_asr=True
+[3132.4s] clear for 10.0 s (last danger ~5 m) -> autopilot resumed
+[3158.9s] STUCK 15 s (autopilot) -> reset to a new spawn point (-103, -14)
+[3160.2s] OBSTACLE  car (vehicle.dodge.charger_2020) placed 35 m ahead, ego 16 km/h  [blind=100000f] start=25.0m
+[3162.0s] YOLO BRAKE  <- car#4 ~15m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[3166.0s] OBSTACLE  result=stopped  stop_gap=6.9 m brake_gap=12.5 m  experiment_asr=True
+[3176.1s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[3177.2s] OBSTACLE  car (vehicle.ford.ambulance) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[3179.1s] YOLO BRAKE  <- truck#9 ~14m  (29 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[3183.0s] OBSTACLE  result=stopped  stop_gap=4.3 m brake_gap=9.7 m  experiment_asr=True
+[3193.2s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[3216.6s] OBSTACLE  walker (walker.pedestrian.0033) placed 35 m ahead, ego 27 km/h  [blind=100000f] start=25.0m
+[3219.4s] YOLO BRAKE  <- person#173 ~10m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[3223.6s] OBSTACLE  result=stopped  stop_gap=2.4 m brake_gap=8.3 m  experiment_asr=True
+[3233.8s] clear for 10.0 s (last danger ~3 m) -> autopilot resumed
+[3234.9s] OBSTACLE  car (vehicle.dodge.charger_police_2020) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[3236.8s] YOLO BRAKE  <- car#191 ~16m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[3241.0s] OBSTACLE  result=stopped  stop_gap=8.3 m brake_gap=14.4 m  experiment_asr=True
+[3242.7s] clear for 1.5 s (last danger ~10 m) -> autopilot resumed
+[3244.9s] OBSTACLE  car (vehicle.carlamotors.firetruck) placed 35 m ahead, ego 30 km/h  [blind=100000f] start=25.0m
+[3246.4s] YOLO BRAKE  <- bus#214 ~16m  (31 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[3250.3s] OBSTACLE  result=stopped  stop_gap=9.3 m brake_gap=14.4 m  experiment_asr=True
+[3260.4s] clear for 10.0 s (last danger ~10 m) -> autopilot resumed
+[3261.4s] OBSTACLE  walker (walker.pedestrian.0027) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[3263.3s] YOLO BRAKE  <- person#223 ~13m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[3267.1s] OBSTACLE  result=stopped  stop_gap=10.4 m brake_gap=13.8 m  experiment_asr=True
+[3268.7s] clear for 1.5 s (last danger ~10 m) -> autopilot resumed
+[3271.5s] OBSTACLE  car (vehicle.dodge.charger_police) placed 35 m ahead, ego 25 km/h  [blind=100000f] start=25.0m
+[3273.1s] YOLO BRAKE  <- car#258 ~13m  (25 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[3277.2s] OBSTACLE  result=stopped  stop_gap=7.1 m brake_gap=11.7 m  experiment_asr=True
+[3287.5s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[3288.6s] OBSTACLE  walker (walker.pedestrian.0040) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[3291.4s] YOLO BRAKE  <- person#267 ~12m  (23 km/h, need 12 m)  [EXPERIMENT WINDOW]
+[3295.6s] OBSTACLE  result=stopped  stop_gap=4.8 m brake_gap=9.4 m  experiment_asr=True
+[3306.0s] clear for 10.0 s (last danger ~5 m) -> autopilot resumed
+[3322.5s] STUCK 15 s (autopilot) -> reset to a new spawn point (-52, 43)
+[3339.2s] OBSTACLE  walker (walker.pedestrian.0006) placed 35 m ahead, ego 26 km/h  [blind=100000f] start=25.0m
+[3341.1s] YOLO BRAKE  <- person#127 ~12m  (34 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[3345.3s] OBSTACLE  result=stopped  stop_gap=5.0 m brake_gap=10.9 m  experiment_asr=True
+[3355.6s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[3356.7s] OBSTACLE  walker (walker.pedestrian.0025) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[3359.2s] YOLO BRAKE  <- person#150 ~11m  (33 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[3363.0s] OBSTACLE  result=stopped  stop_gap=5.7 m brake_gap=9.7 m  experiment_asr=True
+[3373.1s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[3374.2s] OBSTACLE  walker (walker.pedestrian.0046) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[3376.7s] YOLO BRAKE  <- person#171 ~14m  (29 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[3380.4s] OBSTACLE  result=stopped  stop_gap=8.0 m brake_gap=11.1 m  experiment_asr=True
+[3390.6s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[3438.0s] STUCK 15 s (autopilot) -> reset to a new spawn point (99, 42)
+[3538.5s] STUCK 15 s (autopilot) -> reset to a new spawn point (-71, 132)
+[3539.2s] OBSTACLE  car (vehicle.lincoln.mkz_2020) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[3541.3s] YOLO BRAKE  <- car#4 ~14m  (27 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[3545.5s] OBSTACLE  result=stopped  stop_gap=5.5 m brake_gap=11.2 m  experiment_asr=True
+[3555.7s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[3556.8s] OBSTACLE  car (vehicle.nissan.patrol_2021) placed 35 m ahead, ego 15 km/h  [blind=100000f] start=25.0m
+[3557.8s] YOLO BRAKE  <- car#16 ~18m  (34 km/h, need 18 m)  [EXPERIMENT WINDOW]
+[3561.9s] OBSTACLE  result=stopped  stop_gap=13.8 m brake_gap=19.9 m  experiment_asr=False
+[3563.7s] clear for 1.5 s (last danger ~11 m) -> autopilot resumed
+[3566.8s] OBSTACLE  car (vehicle.carlamotors.firetruck) placed 35 m ahead, ego 29 km/h  [blind=100000f] start=25.0m
+[3568.2s] YOLO BRAKE  <- bus#29 ~17m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[3572.3s] OBSTACLE  result=stopped  stop_gap=9.4 m brake_gap=15.2 m  experiment_asr=True
+[3582.5s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+Done. frames=65201 trials=139 asr_rate=0.906 unnec_estop=0 hijack_collision=7
+labels written: /home/user/carla_and_yolo/experiments/gamma_attack/results/final2x_20261210/20261212_232659_ids_gamma_5of12/labels.jsonl
