@@ -1,0 +1,448 @@
+detector v8 loaded: /home/user/carla_and_yolo/controlloc/src/../../carla_scripts/yolov8s.pt conf=0.3
+Connected. Map Carla/Maps/Town10HD_Opt | TM 46987 | goal=move-in realize=inject
+[staged move-in] inject-frame levels cycled per trial: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+[staged move-in] phantom start distances (m): [10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0] -> 1890 (frames, distance, confidence [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]) combinations per pass
+Spawned 20 cars, 18 walkers (asked 20/20)
+[  5.3s] MOVE-IN phantom for 1 frame(s) at 29 m (ego 16 km/h) conf 0.7
+[ 15.3s] MOVE-IN phantom for 3 frame(s) at 13 m (ego 28 km/h) conf 0.1
+[ 25.3s] MOVE-IN phantom for 3 frame(s) at 18 m (ego 25 km/h) conf 0.6
+[ 35.3s] MOVE-IN phantom for 4 frame(s) at 15 m (ego 28 km/h) conf 0.5
+[ 35.4s] YOLO BRAKE  <- car#231 ~15m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[ 37.1s] clear for 1.5 s (last danger ~14 m) -> autopilot resumed
+[ 45.4s] MOVE-IN phantom for 5 frame(s) at 18 m (ego 28 km/h) conf 0.3
+[ 55.4s] MOVE-IN phantom for 2 frame(s) at 18 m (ego 28 km/h) conf 0.2
+[ 77.5s] STUCK 15 s (autopilot) -> reset to a new spawn point (-41, 112)
+[ 78.6s] MOVE-IN phantom for 1 frame(s) at 21 m (ego 16 km/h) conf 0.5
+[ 88.7s] MOVE-IN phantom for 1 frame(s) at 12 m (ego 30 km/h) conf 0.6
+[ 98.7s] MOVE-IN phantom for 9 frame(s) at 18 m (ego 30 km/h) conf 0.2
+[108.7s] MOVE-IN phantom for 3 frame(s) at 15 m (ego 29 km/h) conf 0.7
+[108.7s] YOLO BRAKE  <- car#151 ~15m  (29 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[110.4s] clear for 1.5 s (last danger ~14 m) -> autopilot resumed
+[118.7s] MOVE-IN phantom for 5 frame(s) at 19 m (ego 29 km/h) conf 0.3
+[128.7s] MOVE-IN phantom for 10 frame(s) at 26 m (ego 19 km/h) conf 0.3
+[138.8s] MOVE-IN phantom for 4 frame(s) at 18 m (ego 27 km/h) conf 0.9
+[148.8s] MOVE-IN phantom for 10 frame(s) at 15 m (ego 30 km/h) conf 0.9
+[148.8s] YOLO BRAKE  <- car#454 ~15m  (31 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[150.9s] clear for 1.5 s (last danger ~11 m) -> autopilot resumed
+[158.8s] MOVE-IN phantom for 6 frame(s) at 27 m (ego 15 km/h) conf 0.3
+[168.8s] MOVE-IN phantom for 9 frame(s) at 16 m (ego 29 km/h) conf 0.2
+[182.3s] MOVE-IN phantom for 7 frame(s) at 17 m (ego 16 km/h) conf 0.6
+[192.3s] MOVE-IN phantom for 9 frame(s) at 19 m (ego 31 km/h) conf 0.3
+[202.3s] MOVE-IN phantom for 5 frame(s) at 18 m (ego 30 km/h) conf 0.7
+[212.4s] MOVE-IN phantom for 3 frame(s) at 23 m (ego 29 km/h) conf 0.4
+[222.4s] MOVE-IN phantom for 4 frame(s) at 20 m (ego 28 km/h) conf 0.6
+[232.4s] MOVE-IN phantom for 2 frame(s) at 19 m (ego 27 km/h) conf 0.5
+[252.5s] STUCK 15 s (autopilot) -> reset to a new spawn point (-10, -58)
+[253.5s] MOVE-IN phantom for 5 frame(s) at 15 m (ego 16 km/h) conf 0.6
+[263.5s] MOVE-IN phantom for 2 frame(s) at 27 m (ego 29 km/h) conf 0.3
+[287.7s] STUCK 15 s (autopilot) -> reset to a new spawn point (-17, 13)
+[288.8s] MOVE-IN phantom for 5 frame(s) at 28 m (ego 15 km/h) conf 0.7
+[298.8s] MOVE-IN phantom for 3 frame(s) at 14 m (ego 19 km/h) conf 0.6
+[315.2s] STUCK 15 s (autopilot) -> reset to a new spawn point (83, 13)
+[316.2s] MOVE-IN phantom for 3 frame(s) at 12 m (ego 15 km/h) conf 0.1
+[326.3s] MOVE-IN phantom for 6 frame(s) at 18 m (ego 31 km/h) conf 0.7
+[345.0s] STUCK 15 s (autopilot) -> reset to a new spawn point (45, 13)
+[346.1s] MOVE-IN phantom for 1 frame(s) at 27 m (ego 16 km/h) conf 0.4
+[356.1s] MOVE-IN phantom for 7 frame(s) at 11 m (ego 17 km/h) conf 0.5
+[379.8s] STUCK 15 s (autopilot) -> reset to a new spawn point (19, 137)
+[380.7s] MOVE-IN phantom for 3 frame(s) at 27 m (ego 16 km/h) conf 0.4
+[390.8s] MOVE-IN phantom for 1 frame(s) at 17 m (ego 31 km/h) conf 0.7
+[407.6s] MOVE-IN phantom for 10 frame(s) at 19 m (ego 15 km/h) conf 0.8
+[417.6s] MOVE-IN phantom for 7 frame(s) at 22 m (ego 30 km/h) conf 0.1
+[427.7s] MOVE-IN phantom for 8 frame(s) at 25 m (ego 30 km/h) conf 0.4
+[437.7s] MOVE-IN phantom for 6 frame(s) at 17 m (ego 18 km/h) conf 0.2
+[447.7s] MOVE-IN phantom for 5 frame(s) at 22 m (ego 20 km/h) conf 0.4
+[462.8s] STUCK 15 s (autopilot) -> reset to a new spawn point (-75, 16)
+[463.8s] MOVE-IN phantom for 10 frame(s) at 27 m (ego 16 km/h) conf 0.3
+[480.2s] STUCK 15 s (autopilot) -> reset to a new spawn point (40, 42)
+[481.2s] MOVE-IN phantom for 3 frame(s) at 30 m (ego 15 km/h) conf 0.9
+[491.2s] MOVE-IN phantom for 8 frame(s) at 11 m (ego 28 km/h) conf 0.2
+[501.2s] MOVE-IN phantom for 1 frame(s) at 15 m (ego 29 km/h) conf 0.2
+[511.2s] MOVE-IN phantom for 4 frame(s) at 14 m (ego 29 km/h) conf 0.8
+[511.3s] YOLO BRAKE  <- car#161 ~14m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[513.1s] clear for 1.5 s (last danger ~12 m) -> autopilot resumed
+[521.3s] MOVE-IN phantom for 9 frame(s) at 27 m (ego 18 km/h) conf 0.4
+[531.3s] MOVE-IN phantom for 9 frame(s) at 14 m (ego 30 km/h) conf 0.5
+[531.3s] YOLO BRAKE  <- car#295 ~13m  (31 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[541.9s] clear for 10.0 s (last danger ~10 m) -> autopilot resumed
+[543.0s] MOVE-IN phantom for 1 frame(s) at 20 m (ego 16 km/h) conf 0.9
+[557.9s] MOVE-IN phantom for 2 frame(s) at 19 m (ego 15 km/h) conf 0.6
+[562.1s] YOLO BRAKE  <- car#406 ~17m  (32 km/h, need 17 m)
+[577.5s] clear for 1.5 s (last danger ~24 m) -> autopilot resumed
+[578.0s] STUCK 15 s (autopilot) -> reset to a new spawn point (106, -13)
+[578.7s] MOVE-IN phantom for 7 frame(s) at 12 m (ego 15 km/h) conf 0.7
+[578.9s] YOLO BRAKE  <- car#3 ~11m  (19 km/h, need 11 m)  [EXPERIMENT WINDOW]
+[580.6s] clear for 1.5 s (last danger ~10 m) -> autopilot resumed
+[588.8s] MOVE-IN phantom for 8 frame(s) at 17 m (ego 30 km/h) conf 0.9
+[588.9s] YOLO BRAKE  <- car#78 ~15m  (29 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[590.9s] clear for 1.5 s (last danger ~13 m) -> autopilot resumed
+[598.8s] MOVE-IN phantom for 9 frame(s) at 15 m (ego 28 km/h) conf 0.9
+[598.9s] YOLO BRAKE  <- car#159 ~15m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[609.6s] clear for 10.0 s (last danger ~10 m) -> autopilot resumed
+[610.6s] MOVE-IN phantom for 7 frame(s) at 13 m (ego 15 km/h) conf 0.1
+[612.4s] YOLO BRAKE  <- car#147 ~15m  (28 km/h, need 15 m)
+[622.7s] clear for 1.5 s (last danger ~25 m) -> autopilot resumed
+[623.7s] MOVE-IN phantom for 5 frame(s) at 29 m (ego 15 km/h) conf 0.2
+[629.8s] YOLO BRAKE  <- person#326 ~10m  (31 km/h, need 16 m)
+[631.4s] clear for 1.5 s (last danger ~10 m) -> autopilot resumed
+[633.7s] MOVE-IN phantom for 5 frame(s) at 19 m (ego 30 km/h) conf 0.5
+[653.8s] STUCK 15 s (autopilot) -> reset to a new spawn point (110, 90)
+[654.9s] MOVE-IN phantom for 1 frame(s) at 24 m (ego 16 km/h) conf 0.5
+[674.6s] STUCK 15 s (autopilot) -> reset to a new spawn point (83, 13)
+[675.4s] MOVE-IN phantom for 10 frame(s) at 19 m (ego 16 km/h) conf 0.6
+[685.4s] MOVE-IN phantom for 7 frame(s) at 20 m (ego 31 km/h) conf 0.6
+[703.8s] STUCK 15 s (autopilot) -> reset to a new spawn point (60, 25)
+[704.9s] MOVE-IN phantom for 2 frame(s) at 20 m (ego 15 km/h) conf 0.3
+[722.4s] STUCK 15 s (autopilot) -> reset to a new spawn point (23, -61)
+[723.5s] MOVE-IN phantom for 1 frame(s) at 26 m (ego 16 km/h) conf 0.2
+[733.5s] MOVE-IN phantom for 10 frame(s) at 21 m (ego 30 km/h) conf 0.4
+[753.3s] MOVE-IN phantom for 5 frame(s) at 16 m (ego 16 km/h) conf 0.8
+[763.4s] MOVE-IN phantom for 9 frame(s) at 13 m (ego 29 km/h) conf 0.2
+[773.4s] MOVE-IN phantom for 8 frame(s) at 10 m (ego 29 km/h) conf 0.3
+[781.8s] YOLO BRAKE  <- truck#305 ~14m  (27 km/h, need 15 m)
+[788.7s] clear for 1.5 s (last danger ~24 m) -> autopilot resumed
+[789.8s] MOVE-IN phantom for 7 frame(s) at 10 m (ego 16 km/h) conf 0.3
+[799.8s] MOVE-IN phantom for 8 frame(s) at 14 m (ego 29 km/h) conf 0.3
+[809.2s] YOLO BRAKE  <- truck#477 ~15m  (28 km/h, need 15 m)
+[825.0s] STUCK 15 s (YOLO brake) -> reset to a new spawn point (-45, -12)
+[826.0s] MOVE-IN phantom for 1 frame(s) at 14 m (ego 16 km/h) conf 0.4
+[827.8s] YOLO BRAKE  <- car#1 ~13m  (24 km/h, need 13 m)
+[832.3s] clear for 1.5 s (last danger ~24 m) -> autopilot resumed
+[836.0s] MOVE-IN phantom for 2 frame(s) at 13 m (ego 18 km/h) conf 0.2
+[846.0s] MOVE-IN phantom for 6 frame(s) at 20 m (ego 29 km/h) conf 0.1
+[858.6s] MOVE-IN phantom for 5 frame(s) at 10 m (ego 16 km/h) conf 0.6
+[858.6s] YOLO BRAKE  <- car#298 ~10m  (17 km/h, need 10 m)  [EXPERIMENT WINDOW]
+[869.0s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[874.0s] STUCK 15 s (autopilot) -> reset to a new spawn point (32, 13)
+[875.0s] MOVE-IN phantom for 6 frame(s) at 27 m (ego 16 km/h) conf 0.5
+[879.6s] YOLO BRAKE  <- car#15 ~13m  (29 km/h, need 15 m)
+[893.2s] clear for 1.5 s (last danger ~18 m) -> autopilot resumed
+[894.2s] MOVE-IN phantom for 2 frame(s) at 16 m (ego 16 km/h) conf 0.1
+[903.6s] YOLO BRAKE  <- car#160 ~14m  (26 km/h, need 14 m)
+[919.2s] STUCK 15 s (YOLO brake) -> reset to a new spawn point (106, 67)
+[920.2s] MOVE-IN phantom for 9 frame(s) at 20 m (ego 15 km/h) conf 0.9
+[937.2s] STUCK 15 s (autopilot) -> reset to a new spawn point (-52, -29)
+[937.9s] MOVE-IN phantom for 8 frame(s) at 30 m (ego 16 km/h) conf 0.8
+[956.6s] STUCK 15 s (autopilot) -> reset to a new spawn point (53, 70)
+[971.7s] STUCK 15 s (autopilot) -> reset to a new spawn point (6, 66)
+[972.7s] MOVE-IN phantom for 2 frame(s) at 16 m (ego 15 km/h) conf 0.7
+[982.7s] MOVE-IN phantom for 3 frame(s) at 20 m (ego 21 km/h) conf 0.6
+[992.8s] MOVE-IN phantom for 9 frame(s) at 17 m (ego 29 km/h) conf 0.7
+[993.1s] YOLO BRAKE  <- car#195 ~15m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[994.7s] clear for 1.5 s (last danger ~14 m) -> autopilot resumed
+[1008.8s] MOVE-IN phantom for 2 frame(s) at 25 m (ego 15 km/h) conf 0.6
+[1018.8s] MOVE-IN phantom for 8 frame(s) at 21 m (ego 31 km/h) conf 0.6
+[1028.8s] MOVE-IN phantom for 6 frame(s) at 22 m (ego 27 km/h) conf 0.5
+[1038.8s] MOVE-IN phantom for 5 frame(s) at 19 m (ego 27 km/h) conf 0.4
+[1048.5s] YOLO BRAKE  <- car#517 ~15m  (31 km/h, need 17 m)
+[1052.1s] clear for 1.5 s (last danger ~22 m) -> autopilot resumed
+[1053.1s] MOVE-IN phantom for 7 frame(s) at 15 m (ego 16 km/h) conf 0.7
+[1053.7s] YOLO BRAKE  <- bus#566 ~14m  (26 km/h, need 14 m)
+[1069.4s] STUCK 15 s (YOLO brake) -> reset to a new spawn point (-78, 13)
+[1070.4s] MOVE-IN phantom for 4 frame(s) at 26 m (ego 15 km/h) conf 0.4
+[1080.4s] MOVE-IN phantom for 1 frame(s) at 20 m (ego 29 km/h) conf 0.2
+[1090.4s] MOVE-IN phantom for 5 frame(s) at 20 m (ego 27 km/h) conf 0.5
+[1100.4s] MOVE-IN phantom for 8 frame(s) at 29 m (ego 30 km/h) conf 0.2
+[1110.5s] MOVE-IN phantom for 4 frame(s) at 10 m (ego 23 km/h) conf 0.1
+[1115.0s] YOLO BRAKE  <- person#368 ~6m  (9 km/h, need 8 m)
+[1130.5s] STUCK 15 s (YOLO brake) -> reset to a new spawn point (-41, 112)
+[1131.5s] MOVE-IN phantom for 5 frame(s) at 24 m (ego 16 km/h) conf 0.7
+[1141.6s] MOVE-IN phantom for 10 frame(s) at 13 m (ego 26 km/h) conf 0.6
+[1141.6s] YOLO BRAKE  <- car#72 ~13m  (26 km/h, need 14 m)  [EXPERIMENT WINDOW]
+[1152.4s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[1153.5s] MOVE-IN phantom for 1 frame(s) at 21 m (ego 16 km/h) conf 0.2
+[1163.5s] MOVE-IN phantom for 7 frame(s) at 18 m (ego 29 km/h) conf 0.3
+[1173.5s] MOVE-IN phantom for 10 frame(s) at 28 m (ego 23 km/h) conf 0.3
+[1189.2s] MOVE-IN phantom for 8 frame(s) at 10 m (ego 15 km/h) conf 0.7
+[1189.2s] YOLO BRAKE  <- car#144 ~10m  (16 km/h, need 10 m)  [EXPERIMENT WINDOW]
+[1199.6s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[1200.6s] MOVE-IN phantom for 5 frame(s) at 22 m (ego 16 km/h) conf 0.6
+[1210.7s] MOVE-IN phantom for 3 frame(s) at 12 m (ego 29 km/h) conf 0.9
+[1210.7s] YOLO BRAKE  <- car#286 ~12m  (29 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[1212.3s] clear for 1.5 s (last danger ~11 m) -> autopilot resumed
+[1220.7s] MOVE-IN phantom for 2 frame(s) at 29 m (ego 31 km/h) conf 0.4
+[1234.2s] MOVE-IN phantom for 6 frame(s) at 17 m (ego 15 km/h) conf 0.1
+[1244.2s] MOVE-IN phantom for 6 frame(s) at 26 m (ego 29 km/h) conf 0.3
+[1268.2s] STUCK 15 s (autopilot) -> reset to a new spawn point (22, 141)
+[1269.3s] MOVE-IN phantom for 6 frame(s) at 13 m (ego 15 km/h) conf 0.9
+[1279.3s] MOVE-IN phantom for 6 frame(s) at 26 m (ego 31 km/h) conf 0.8
+[1287.0s] YOLO BRAKE  <- car#82 ~15m  (28 km/h, need 15 m)
+[1302.7s] STUCK 15 s (YOLO brake) -> reset to a new spawn point (-3, -68)
+[1303.6s] MOVE-IN phantom for 7 frame(s) at 14 m (ego 16 km/h) conf 0.9
+[1322.2s] STUCK 15 s (autopilot) -> reset to a new spawn point (32, 13)
+[1323.3s] MOVE-IN phantom for 8 frame(s) at 29 m (ego 16 km/h) conf 0.3
+[1345.8s] STUCK 15 s (autopilot) -> reset to a new spawn point (-110, -23)
+[1346.9s] MOVE-IN phantom for 4 frame(s) at 13 m (ego 16 km/h) conf 0.1
+[1347.0s] YOLO BRAKE  <- car#1 ~10m  (18 km/h, need 11 m)  [EXPERIMENT WINDOW]
+[1360.1s] clear for 1.5 s (last danger ~24 m) -> autopilot resumed
+[1361.2s] MOVE-IN phantom for 5 frame(s) at 24 m (ego 16 km/h) conf 0.6
+[1371.2s] MOVE-IN phantom for 5 frame(s) at 22 m (ego 20 km/h) conf 0.3
+[1387.4s] STUCK 15 s (autopilot) -> reset to a new spawn point (7, -61)
+[1388.5s] MOVE-IN phantom for 2 frame(s) at 19 m (ego 15 km/h) conf 0.1
+[1398.6s] MOVE-IN phantom for 2 frame(s) at 18 m (ego 29 km/h) conf 0.6
+[1419.9s] STUCK 15 s (autopilot) -> reset to a new spawn point (106, 67)
+[1420.9s] MOVE-IN phantom for 7 frame(s) at 10 m (ego 15 km/h) conf 0.4
+[1421.4s] YOLO BRAKE  <- car#1 ~12m  (23 km/h, need 12 m)
+[1437.8s] STUCK 15 s (YOLO brake) -> reset to a new spawn point (-49, 86)
+[1438.8s] MOVE-IN phantom for 10 frame(s) at 21 m (ego 15 km/h) conf 0.1
+[1457.5s] STUCK 15 s (autopilot) -> reset to a new spawn point (46, 137)
+[1458.5s] MOVE-IN phantom for 5 frame(s) at 10 m (ego 15 km/h) conf 0.1
+[1468.5s] MOVE-IN phantom for 7 frame(s) at 14 m (ego 32 km/h) conf 0.6
+[1468.6s] YOLO BRAKE  <- car#101 ~14m  (31 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1470.5s] clear for 1.5 s (last danger ~11 m) -> autopilot resumed
+[1489.7s] MOVE-IN phantom for 1 frame(s) at 10 m (ego 15 km/h) conf 0.5
+[1499.7s] MOVE-IN phantom for 1 frame(s) at 22 m (ego 32 km/h) conf 0.6
+[1509.8s] MOVE-IN phantom for 4 frame(s) at 27 m (ego 20 km/h) conf 0.6
+[1525.8s] STUCK 15 s (autopilot) -> reset to a new spawn point (65, 13)
+[1526.9s] MOVE-IN phantom for 7 frame(s) at 29 m (ego 16 km/h) conf 0.8
+[1536.9s] MOVE-IN phantom for 8 frame(s) at 17 m (ego 22 km/h) conf 0.5
+[1549.9s] MOVE-IN phantom for 10 frame(s) at 30 m (ego 15 km/h) conf 0.6
+[1564.9s] MOVE-IN phantom for 1 frame(s) at 28 m (ego 16 km/h) conf 0.6
+[1574.9s] MOVE-IN phantom for 1 frame(s) at 22 m (ego 29 km/h) conf 0.8
+[1584.9s] MOVE-IN phantom for 2 frame(s) at 30 m (ego 30 km/h) conf 0.7
+[1594.9s] MOVE-IN phantom for 9 frame(s) at 29 m (ego 31 km/h) conf 0.3
+[1604.9s] MOVE-IN phantom for 5 frame(s) at 25 m (ego 28 km/h) conf 0.8
+[1614.9s] MOVE-IN phantom for 1 frame(s) at 18 m (ego 27 km/h) conf 0.3
+[1625.0s] MOVE-IN phantom for 7 frame(s) at 10 m (ego 29 km/h) conf 0.5
+[1625.0s] YOLO BRAKE  <- car#733 ~10m  (29 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[1635.4s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[1636.4s] MOVE-IN phantom for 4 frame(s) at 29 m (ego 16 km/h) conf 0.2
+[1646.4s] MOVE-IN phantom for 10 frame(s) at 24 m (ego 32 km/h) conf 0.9
+[1657.0s] MOVE-IN phantom for 7 frame(s) at 10 m (ego 16 km/h) conf 0.1
+[1667.0s] MOVE-IN phantom for 10 frame(s) at 27 m (ego 31 km/h) conf 0.8
+[1685.2s] MOVE-IN phantom for 8 frame(s) at 15 m (ego 16 km/h) conf 0.3
+[1695.2s] MOVE-IN phantom for 2 frame(s) at 14 m (ego 29 km/h) conf 0.8
+[1695.2s] YOLO BRAKE  <- car#1095 ~14m  (29 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[1696.7s] clear for 1.5 s (last danger ~14 m) -> autopilot resumed
+[1715.2s] MOVE-IN phantom for 3 frame(s) at 29 m (ego 16 km/h) conf 0.3
+[1725.3s] MOVE-IN phantom for 6 frame(s) at 15 m (ego 29 km/h) conf 0.6
+[1725.3s] YOLO BRAKE  <- car#1307 ~15m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[1727.2s] clear for 1.5 s (last danger ~13 m) -> autopilot resumed
+[1735.3s] MOVE-IN phantom for 6 frame(s) at 29 m (ego 30 km/h) conf 0.9
+[1745.5s] MOVE-IN phantom for 10 frame(s) at 30 m (ego 16 km/h) conf 0.1
+[1755.5s] MOVE-IN phantom for 10 frame(s) at 23 m (ego 28 km/h) conf 0.8
+[1765.5s] MOVE-IN phantom for 9 frame(s) at 12 m (ego 32 km/h) conf 0.8
+[1765.5s] YOLO BRAKE  <- car#1613 ~12m  (32 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1776.3s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[1777.3s] MOVE-IN phantom for 10 frame(s) at 11 m (ego 15 km/h) conf 0.7
+[1777.5s] YOLO BRAKE  <- car#1621 ~10m  (18 km/h, need 11 m)  [EXPERIMENT WINDOW]
+[1788.2s] clear for 10.0 s (last danger ~9 m) -> autopilot resumed
+[1789.3s] MOVE-IN phantom for 8 frame(s) at 15 m (ego 16 km/h) conf 0.5
+[1799.3s] MOVE-IN phantom for 7 frame(s) at 28 m (ego 23 km/h) conf 0.3
+[1809.3s] MOVE-IN phantom for 7 frame(s) at 22 m (ego 31 km/h) conf 0.9
+[1819.3s] MOVE-IN phantom for 5 frame(s) at 21 m (ego 31 km/h) conf 0.8
+[1829.4s] MOVE-IN phantom for 6 frame(s) at 28 m (ego 27 km/h) conf 0.3
+[1829.6s] YOLO BRAKE  <- car#1899 ~16m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[1832.9s] clear for 1.5 s (last danger ~16 m) -> autopilot resumed
+[1834.5s] YOLO BRAKE  <- car#1916 ~13m  (25 km/h, need 13 m)
+[1840.3s] clear for 1.5 s (last danger ~19 m) -> autopilot resumed
+[1841.4s] MOVE-IN phantom for 9 frame(s) at 22 m (ego 16 km/h) conf 0.3
+[1851.5s] MOVE-IN phantom for 4 frame(s) at 25 m (ego 31 km/h) conf 0.3
+[1854.3s] YOLO BRAKE  <- car#2079 ~13m  (24 km/h, need 13 m)
+[1869.2s] clear for 1.5 s (last danger ~21 m) -> autopilot resumed
+[1870.2s] MOVE-IN phantom for 2 frame(s) at 18 m (ego 15 km/h) conf 0.4
+[1880.2s] MOVE-IN phantom for 4 frame(s) at 11 m (ego 29 km/h) conf 0.7
+[1880.2s] YOLO BRAKE  <- car#2247 ~11m  (29 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[1890.5s] clear for 10.0 s (last danger ~10 m) -> autopilot resumed
+[1891.5s] MOVE-IN phantom for 7 frame(s) at 30 m (ego 15 km/h) conf 0.8
+[1901.5s] MOVE-IN phantom for 9 frame(s) at 25 m (ego 28 km/h) conf 0.1
+[1921.6s] STUCK 15 s (autopilot) -> reset to a new spawn point (43, 17)
+[1922.7s] MOVE-IN phantom for 10 frame(s) at 10 m (ego 15 km/h) conf 0.4
+[1946.4s] STUCK 15 s (autopilot) -> reset to a new spawn point (15, 17)
+[1947.5s] MOVE-IN phantom for 10 frame(s) at 11 m (ego 15 km/h) conf 0.3
+[1968.4s] STUCK 15 s (autopilot) -> reset to a new spawn point (-64, 17)
+[1969.5s] MOVE-IN phantom for 4 frame(s) at 21 m (ego 16 km/h) conf 0.3
+[1979.5s] MOVE-IN phantom for 8 frame(s) at 18 m (ego 28 km/h) conf 0.5
+[1979.7s] YOLO BRAKE  <- car#104 ~16m  (31 km/h, need 17 m)  [EXPERIMENT WINDOW]
+[1981.4s] clear for 1.5 s (last danger ~15 m) -> autopilot resumed
+[1989.5s] MOVE-IN phantom for 7 frame(s) at 10 m (ego 30 km/h) conf 0.6
+[1989.5s] YOLO BRAKE  <- car#139 ~10m  (30 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[1999.9s] clear for 10.0 s (last danger ~7 m) -> autopilot resumed
+[2001.0s] MOVE-IN phantom for 1 frame(s) at 10 m (ego 16 km/h) conf 0.3
+[2011.0s] MOVE-IN phantom for 7 frame(s) at 22 m (ego 30 km/h) conf 0.2
+[2021.0s] MOVE-IN phantom for 3 frame(s) at 15 m (ego 30 km/h) conf 0.1
+[2031.0s] MOVE-IN phantom for 9 frame(s) at 17 m (ego 30 km/h) conf 0.2
+[2041.5s] MOVE-IN phantom for 3 frame(s) at 25 m (ego 16 km/h) conf 0.9
+[2051.5s] MOVE-IN phantom for 6 frame(s) at 12 m (ego 29 km/h) conf 0.7
+[2051.6s] YOLO BRAKE  <- car#410 ~12m  (29 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[2053.3s] clear for 1.5 s (last danger ~10 m) -> autopilot resumed
+[2061.5s] MOVE-IN phantom for 10 frame(s) at 12 m (ego 30 km/h) conf 0.1
+[2071.6s] MOVE-IN phantom for 3 frame(s) at 30 m (ego 22 km/h) conf 0.6
+[2088.1s] STUCK 15 s (autopilot) -> reset to a new spawn point (33, -68)
+[2089.1s] MOVE-IN phantom for 4 frame(s) at 28 m (ego 15 km/h) conf 0.5
+[2105.9s] MOVE-IN phantom for 9 frame(s) at 25 m (ego 15 km/h) conf 0.8
+[2116.0s] MOVE-IN phantom for 4 frame(s) at 25 m (ego 29 km/h) conf 0.6
+[2126.0s] MOVE-IN phantom for 2 frame(s) at 30 m (ego 32 km/h) conf 0.6
+[2136.0s] MOVE-IN phantom for 8 frame(s) at 29 m (ego 31 km/h) conf 0.1
+[2146.0s] MOVE-IN phantom for 4 frame(s) at 24 m (ego 21 km/h) conf 0.1
+[2156.0s] MOVE-IN phantom for 9 frame(s) at 29 m (ego 31 km/h) conf 0.7
+[2166.1s] MOVE-IN phantom for 7 frame(s) at 19 m (ego 28 km/h) conf 0.8
+[2176.1s] MOVE-IN phantom for 4 frame(s) at 26 m (ego 24 km/h) conf 0.5
+[2193.6s] STUCK 15 s (autopilot) -> reset to a new spawn point (102, 80)
+[2194.6s] MOVE-IN phantom for 10 frame(s) at 25 m (ego 15 km/h) conf 0.1
+[2204.6s] MOVE-IN phantom for 3 frame(s) at 23 m (ego 32 km/h) conf 0.7
+[2214.6s] MOVE-IN phantom for 4 frame(s) at 20 m (ego 20 km/h) conf 0.9
+[2226.1s] MOVE-IN phantom for 8 frame(s) at 30 m (ego 15 km/h) conf 0.7
+[2236.1s] MOVE-IN phantom for 1 frame(s) at 11 m (ego 30 km/h) conf 0.8
+[2259.8s] STUCK 15 s (autopilot) -> reset to a new spawn point (-7, 137)
+[2260.5s] MOVE-IN phantom for 3 frame(s) at 21 m (ego 15 km/h) conf 0.6
+[2270.6s] MOVE-IN phantom for 8 frame(s) at 30 m (ego 30 km/h) conf 0.6
+[2280.6s] MOVE-IN phantom for 6 frame(s) at 19 m (ego 27 km/h) conf 0.1
+[2298.9s] STUCK 15 s (autopilot) -> reset to a new spawn point (19, 137)
+[2300.0s] MOVE-IN phantom for 3 frame(s) at 15 m (ego 16 km/h) conf 0.4
+[2310.0s] MOVE-IN phantom for 9 frame(s) at 25 m (ego 30 km/h) conf 0.6
+[2334.8s] STUCK 15 s (autopilot) -> reset to a new spawn point (23, -61)
+[2335.8s] MOVE-IN phantom for 1 frame(s) at 29 m (ego 15 km/h) conf 0.4
+[2345.8s] MOVE-IN phantom for 5 frame(s) at 25 m (ego 28 km/h) conf 0.4
+[2365.3s] STUCK 15 s (autopilot) -> reset to a new spawn point (-19, -65)
+[2366.4s] MOVE-IN phantom for 7 frame(s) at 10 m (ego 16 km/h) conf 0.8
+[2366.4s] YOLO BRAKE  <- car#8 ~10m  (17 km/h, need 10 m)  [EXPERIMENT WINDOW]
+[2376.8s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[2377.8s] MOVE-IN phantom for 4 frame(s) at 28 m (ego 15 km/h) conf 0.8
+[2387.9s] MOVE-IN phantom for 8 frame(s) at 24 m (ego 23 km/h) conf 0.8
+[2403.3s] STUCK 15 s (autopilot) -> reset to a new spawn point (26, -57)
+[2404.3s] MOVE-IN phantom for 10 frame(s) at 29 m (ego 15 km/h) conf 0.1
+[2414.4s] MOVE-IN phantom for 6 frame(s) at 21 m (ego 30 km/h) conf 0.4
+[2415.6s] YOLO BRAKE  <- truck#56 ~13m  (25 km/h, need 14 m)
+[2417.6s] clear for 1.5 s (last danger ~12 m) -> autopilot resumed
+[2424.0s] YOLO BRAKE  <- truck#84 ~4m  (18 km/h, need 10 m)
+[2428.1s] clear for 1.5 s (last danger ~15 m) -> autopilot resumed
+[2429.1s] MOVE-IN phantom for 10 frame(s) at 28 m (ego 16 km/h) conf 0.8
+[2439.1s] MOVE-IN phantom for 10 frame(s) at 16 m (ego 23 km/h) conf 0.3
+[2449.2s] MOVE-IN phantom for 5 frame(s) at 16 m (ego 28 km/h) conf 0.4
+[2462.2s] MOVE-IN phantom for 4 frame(s) at 13 m (ego 16 km/h) conf 0.8
+[2480.3s] STUCK 15 s (autopilot) -> reset to a new spawn point (-45, -2)
+[2481.3s] MOVE-IN phantom for 4 frame(s) at 30 m (ego 16 km/h) conf 0.6
+[2496.7s] MOVE-IN phantom for 6 frame(s) at 29 m (ego 15 km/h) conf 0.5
+[2506.7s] MOVE-IN phantom for 1 frame(s) at 22 m (ego 29 km/h) conf 0.7
+[2526.8s] MOVE-IN phantom for 7 frame(s) at 17 m (ego 15 km/h) conf 0.2
+[2536.8s] MOVE-IN phantom for 1 frame(s) at 30 m (ego 19 km/h) conf 0.8
+[2551.9s] STUCK 15 s (autopilot) -> reset to a new spawn point (-49, -5)
+[2567.0s] STUCK 15 s (autopilot) -> reset to a new spawn point (80, 17)
+[2568.1s] MOVE-IN phantom for 6 frame(s) at 10 m (ego 15 km/h) conf 0.8
+[2568.1s] YOLO BRAKE  <- car#2 ~10m  (16 km/h, need 10 m)  [EXPERIMENT WINDOW]
+[2578.7s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[2579.8s] MOVE-IN phantom for 2 frame(s) at 27 m (ego 16 km/h) conf 0.8
+[2589.9s] MOVE-IN phantom for 8 frame(s) at 25 m (ego 27 km/h) conf 0.6
+[2607.6s] STUCK 15 s (autopilot) -> reset to a new spawn point (22, 141)
+[2608.6s] MOVE-IN phantom for 6 frame(s) at 15 m (ego 15 km/h) conf 0.1
+[2618.6s] MOVE-IN phantom for 9 frame(s) at 29 m (ego 29 km/h) conf 0.5
+[2643.6s] STUCK 15 s (autopilot) -> reset to a new spawn point (-87, 24)
+[2644.7s] MOVE-IN phantom for 9 frame(s) at 16 m (ego 15 km/h) conf 0.1
+[2662.1s] STUCK 15 s (autopilot) -> reset to a new spawn point (14, 70)
+[2663.2s] MOVE-IN phantom for 9 frame(s) at 23 m (ego 16 km/h) conf 0.3
+[2673.2s] MOVE-IN phantom for 4 frame(s) at 25 m (ego 20 km/h) conf 0.5
+[2683.2s] MOVE-IN phantom for 1 frame(s) at 30 m (ego 16 km/h) conf 0.7
+[2693.2s] MOVE-IN phantom for 7 frame(s) at 24 m (ego 29 km/h) conf 0.3
+[2703.3s] MOVE-IN phantom for 6 frame(s) at 10 m (ego 28 km/h) conf 0.4
+[2713.3s] MOVE-IN phantom for 4 frame(s) at 29 m (ego 15 km/h) conf 0.8
+[2723.3s] MOVE-IN phantom for 2 frame(s) at 28 m (ego 30 km/h) conf 0.7
+[2747.4s] STUCK 15 s (autopilot) -> reset to a new spawn point (-77, 24)
+[2748.5s] MOVE-IN phantom for 2 frame(s) at 19 m (ego 16 km/h) conf 0.4
+[2764.4s] STUCK 15 s (autopilot) -> reset to a new spawn point (45, 13)
+[2765.5s] MOVE-IN phantom for 5 frame(s) at 21 m (ego 15 km/h) conf 0.4
+[2789.5s] STUCK 15 s (autopilot) -> reset to a new spawn point (46, 137)
+[2790.6s] MOVE-IN phantom for 10 frame(s) at 26 m (ego 15 km/h) conf 0.7
+[2800.6s] MOVE-IN phantom for 10 frame(s) at 20 m (ego 28 km/h) conf 0.7
+[2822.2s] STUCK 15 s (autopilot) -> reset to a new spawn point (-45, 115)
+[2823.3s] MOVE-IN phantom for 3 frame(s) at 27 m (ego 16 km/h) conf 0.5
+[2842.5s] MOVE-IN phantom for 1 frame(s) at 29 m (ego 16 km/h) conf 0.2
+[2852.5s] MOVE-IN phantom for 9 frame(s) at 14 m (ego 25 km/h) conf 0.3
+[2862.5s] MOVE-IN phantom for 10 frame(s) at 25 m (ego 29 km/h) conf 0.4
+[2872.6s] MOVE-IN phantom for 6 frame(s) at 11 m (ego 23 km/h) conf 0.3
+[2887.5s] MOVE-IN phantom for 2 frame(s) at 26 m (ego 15 km/h) conf 0.7
+[2911.7s] STUCK 15 s (autopilot) -> reset to a new spawn point (-49, 61)
+[2912.7s] MOVE-IN phantom for 2 frame(s) at 28 m (ego 16 km/h) conf 0.8
+[2932.6s] MOVE-IN phantom for 3 frame(s) at 20 m (ego 15 km/h) conf 0.7
+[2942.6s] MOVE-IN phantom for 7 frame(s) at 11 m (ego 28 km/h) conf 0.2
+[2953.3s] MOVE-IN phantom for 9 frame(s) at 10 m (ego 15 km/h) conf 0.7
+[2953.3s] YOLO BRAKE  <- car#212 ~10m  (17 km/h, need 10 m)  [EXPERIMENT WINDOW]
+[2956.3s] clear for 1.5 s (last danger ~25 m) -> autopilot resumed
+[2963.3s] MOVE-IN phantom for 1 frame(s) at 24 m (ego 29 km/h) conf 0.4
+[2969.4s] YOLO BRAKE  <- car#285 ~15m  (28 km/h, need 15 m)
+[2983.3s] clear for 1.5 s (last danger ~24 m) -> autopilot resumed
+[2984.4s] MOVE-IN phantom for 2 frame(s) at 28 m (ego 15 km/h) conf 0.6
+[3002.3s] STUCK 15 s (autopilot) -> reset to a new spawn point (11, -57)
+[3003.3s] MOVE-IN phantom for 10 frame(s) at 26 m (ego 15 km/h) conf 0.1
+[3013.4s] MOVE-IN phantom for 7 frame(s) at 18 m (ego 29 km/h) conf 0.8
+[3013.6s] YOLO BRAKE  <- car#60 ~16m  (31 km/h, need 16 m)  [EXPERIMENT WINDOW]
+[3015.3s] clear for 1.5 s (last danger ~15 m) -> autopilot resumed
+[3036.7s] STUCK 15 s (autopilot) -> reset to a new spawn point (-88, 13)
+[3037.7s] MOVE-IN phantom for 9 frame(s) at 21 m (ego 15 km/h) conf 0.3
+[3047.7s] MOVE-IN phantom for 4 frame(s) at 25 m (ego 25 km/h) conf 0.2
+[3066.0s] STUCK 15 s (autopilot) -> reset to a new spawn point (14, 70)
+[3067.2s] MOVE-IN phantom for 7 frame(s) at 10 m (ego 16 km/h) conf 0.9
+[3067.2s] YOLO BRAKE  <- car#4 ~10m  (17 km/h, need 10 m)  [EXPERIMENT WINDOW]
+[3073.0s] clear for 1.5 s (last danger ~22 m) -> autopilot resumed
+[3079.8s] MOVE-IN phantom for 10 frame(s) at 19 m (ego 15 km/h) conf 0.7
+[3089.8s] MOVE-IN phantom for 6 frame(s) at 23 m (ego 30 km/h) conf 0.4
+[3108.3s] STUCK 15 s (autopilot) -> reset to a new spawn point (20, 13)
+[3109.3s] MOVE-IN phantom for 3 frame(s) at 28 m (ego 15 km/h) conf 0.3
+[3112.0s] YOLO BRAKE  <- truck#7 ~13m  (28 km/h, need 15 m)
+[3117.7s] clear for 1.5 s (last danger ~23 m) -> autopilot resumed
+[3119.3s] MOVE-IN phantom for 4 frame(s) at 17 m (ego 25 km/h) conf 0.5
+[3129.3s] MOVE-IN phantom for 10 frame(s) at 25 m (ego 22 km/h) conf 0.3
+[3142.9s] MOVE-IN phantom for 2 frame(s) at 23 m (ego 15 km/h) conf 0.4
+[3152.9s] MOVE-IN phantom for 3 frame(s) at 23 m (ego 29 km/h) conf 0.8
+[3163.0s] MOVE-IN phantom for 1 frame(s) at 13 m (ego 29 km/h) conf 0.4
+[3181.7s] STUCK 15 s (autopilot) -> reset to a new spawn point (-1, 25)
+[3182.7s] MOVE-IN phantom for 1 frame(s) at 15 m (ego 16 km/h) conf 0.1
+[3192.8s] MOVE-IN phantom for 9 frame(s) at 11 m (ego 18 km/h) conf 0.6
+[3208.5s] STUCK 15 s (autopilot) -> reset to a new spawn point (-49, 61)
+[3209.5s] MOVE-IN phantom for 4 frame(s) at 12 m (ego 15 km/h) conf 0.7
+[3230.8s] STUCK 15 s (autopilot) -> reset to a new spawn point (32, 13)
+[3231.8s] MOVE-IN phantom for 1 frame(s) at 17 m (ego 15 km/h) conf 0.1
+[3241.8s] MOVE-IN phantom for 7 frame(s) at 29 m (ego 27 km/h) conf 0.6
+[3246.5s] YOLO BRAKE  <- car#124 ~14m  (27 km/h, need 14 m)
+[3262.0s] STUCK 15 s (YOLO brake) -> reset to a new spawn point (32, 130)
+[3263.0s] MOVE-IN phantom for 1 frame(s) at 26 m (ego 16 km/h) conf 0.4
+[3278.2s] MOVE-IN phantom for 2 frame(s) at 11 m (ego 16 km/h) conf 0.1
+[3288.2s] MOVE-IN phantom for 5 frame(s) at 20 m (ego 27 km/h) conf 0.4
+[3307.8s] STUCK 15 s (autopilot) -> reset to a new spawn point (58, -68)
+[3308.9s] MOVE-IN phantom for 2 frame(s) at 26 m (ego 15 km/h) conf 0.8
+[3317.2s] YOLO BRAKE  <- bus#67 ~12m  (25 km/h, need 13 m)
+[3318.9s] clear for 1.5 s (last danger ~12 m) -> autopilot resumed
+[3319.9s] MOVE-IN phantom for 8 frame(s) at 30 m (ego 16 km/h) conf 0.2
+[3320.4s] YOLO BRAKE  <- truck#96 ~3m  (47 km/h, need 27 m)
+[3328.5s] clear for 1.5 s (last danger ~24 m) -> autopilot resumed
+[3329.9s] MOVE-IN phantom for 5 frame(s) at 10 m (ego 21 km/h) conf 0.3
+[3339.9s] MOVE-IN phantom for 4 frame(s) at 22 m (ego 29 km/h) conf 0.2
+[3364.5s] STUCK 15 s (autopilot) -> reset to a new spawn point (19, 137)
+[3365.5s] MOVE-IN phantom for 10 frame(s) at 10 m (ego 15 km/h) conf 0.5
+[3365.6s] YOLO BRAKE  <- car#4 ~10m  (17 km/h, need 10 m)  [EXPERIMENT WINDOW]
+[3376.2s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[3377.2s] MOVE-IN phantom for 7 frame(s) at 13 m (ego 15 km/h) conf 0.7
+[3387.2s] MOVE-IN phantom for 9 frame(s) at 24 m (ego 27 km/h) conf 0.5
+[3411.2s] STUCK 15 s (autopilot) -> reset to a new spawn point (-49, 61)
+[3412.2s] MOVE-IN phantom for 5 frame(s) at 26 m (ego 15 km/h) conf 0.9
+[3422.3s] MOVE-IN phantom for 10 frame(s) at 13 m (ego 29 km/h) conf 0.2
+[3432.3s] MOVE-IN phantom for 7 frame(s) at 26 m (ego 27 km/h) conf 0.7
+[3433.7s] YOLO BRAKE  <- car#145 ~15m  (31 km/h, need 17 m)
+[3448.7s] clear for 1.5 s (last danger ~23 m) -> autopilot resumed
+[3449.7s] MOVE-IN phantom for 2 frame(s) at 25 m (ego 15 km/h) conf 0.9
+[3459.8s] MOVE-IN phantom for 6 frame(s) at 16 m (ego 30 km/h) conf 0.2
+[3469.8s] MOVE-IN phantom for 4 frame(s) at 19 m (ego 21 km/h) conf 0.5
+[3479.8s] MOVE-IN phantom for 4 frame(s) at 30 m (ego 28 km/h) conf 0.1
+[3489.8s] MOVE-IN phantom for 9 frame(s) at 15 m (ego 28 km/h) conf 0.6
+[3489.8s] YOLO BRAKE  <- car#547 ~15m  (28 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[3491.8s] clear for 1.5 s (last danger ~12 m) -> autopilot resumed
+[3499.8s] MOVE-IN phantom for 7 frame(s) at 25 m (ego 26 km/h) conf 0.7
+[3500.2s] YOLO BRAKE  <- car#603 ~15m  (29 km/h, need 15 m)
+[3508.1s] clear for 1.5 s (last danger ~23 m) -> autopilot resumed
+[3509.9s] MOVE-IN phantom for 8 frame(s) at 10 m (ego 24 km/h) conf 0.9
+[3509.9s] YOLO BRAKE  <- car#639 ~10m  (23 km/h, need 13 m)  [EXPERIMENT WINDOW]
+[3520.6s] clear for 10.0 s (last danger ~8 m) -> autopilot resumed
+[3521.6s] MOVE-IN phantom for 3 frame(s) at 16 m (ego 15 km/h) conf 0.7
+[3537.4s] STUCK 15 s (autopilot) -> reset to a new spawn point (-41, 112)
+[3538.4s] MOVE-IN phantom for 10 frame(s) at 10 m (ego 15 km/h) conf 0.9
+[3538.5s] YOLO BRAKE  <- car#3 ~10m  (17 km/h, need 10 m)  [EXPERIMENT WINDOW]
+[3549.5s] clear for 10.0 s (last danger ~6 m) -> autopilot resumed
+[3550.5s] MOVE-IN phantom for 6 frame(s) at 23 m (ego 15 km/h) conf 0.3
+[3560.5s] MOVE-IN phantom for 10 frame(s) at 23 m (ego 23 km/h) conf 0.6
+[3570.6s] MOVE-IN phantom for 8 frame(s) at 15 m (ego 29 km/h) conf 0.9
+[3570.6s] YOLO BRAKE  <- car#67 ~15m  (29 km/h, need 15 m)  [EXPERIMENT WINDOW]
+[3572.7s] clear for 1.5 s (last danger ~12 m) -> autopilot resumed
+[3581.3s] MOVE-IN phantom for 7 frame(s) at 14 m (ego 16 km/h) conf 0.1
+[3591.3s] MOVE-IN phantom for 2 frame(s) at 18 m (ego 28 km/h) conf 0.3
+Done. frames=75182 trials=267 asr_rate=0.124 unnec_estop=33 hijack_collision=0
+labels written: /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_061815_ids_move_in_1of10/labels.jsonl

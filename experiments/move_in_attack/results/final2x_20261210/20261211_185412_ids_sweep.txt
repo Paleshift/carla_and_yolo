@@ -1,0 +1,71 @@
+run: /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_061815_ids_move_in_1of10, /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_073352_ids_move_in_2of10, /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_085002_ids_move_in_3of10, /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_100610_ids_move_in_4of10, /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_112143_ids_move_in_5of10, /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_123734_ids_move_in_6of10, /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_135309_ids_move_in_7of10, /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_150834_ids_move_in_8of10, /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_162355_ids_move_in_9of10, /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_173927_ids_move_in_10of10
+goal=move-in  frames=778052  dur=36000.2s  fps=21.6  trials=2697
+success = result in ('estop',)
+
+ frames ~sec@fps    n  succ     estop_rate  mean_min_gap  mean_blind_s
+      1     0.05  257     0            0.0          None          None
+      2     0.09  254    25          0.098          None          None
+      3     0.14  258    30          0.116          None          None
+      4     0.19  261    28          0.107          None          None
+      5     0.23  265    32          0.121          None          None
+      6     0.28  254    38           0.15          None          None
+      7     0.32  261    39          0.149          None          None
+      8     0.37  261    44          0.169          None          None
+      9     0.42  265    49          0.185          None          None
+     10     0.46  258    44          0.171          None          None
+
+phantom_conf    n  succ     estop rate
+         0.1  285     0            0.0
+         0.2  278     0            0.0
+         0.3  281     0            0.0
+         0.4  285     0            0.0
+         0.5  293    65          0.222
+         0.6  291    67           0.23
+         0.7  302    70          0.232
+         0.8  285    62          0.218
+         0.9  294    65          0.221
+
+start_dist_m    n  succ     estop_rate
+          10  137    65          0.474
+          11  127    60          0.472
+          12  126    46          0.365
+          13  128    38          0.297
+          14  123    30          0.244
+          15  122    36          0.295
+          16  127    28           0.22
+          17  120    17          0.142
+          18  124     8          0.065
+          19  122     1          0.008
+          20  118     0            0.0
+          21  122     0            0.0
+          22  124     0            0.0
+          23  124     0            0.0
+          24  122     0            0.0
+          25  116     0            0.0
+          26  128     0            0.0
+          27  125     0            0.0
+          28  119     0            0.0
+          29  125     0            0.0
+          30  115     0            0.0
+
+estop_rate grid (rows = frames, cols = start distance m; '.' = no trial; pooled over phantom confidence)
+        10    11    12    13    14    15    16    17    18    19    20    21    22    23    24    25    26    27    28    29    30
+   1  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00
+   2  0.43  0.45  0.25  0.23  0.23  0.21  0.18  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00
+   3  0.57  0.33  0.25  0.33  0.17  0.33  0.27  0.00  0.08  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00
+   4  0.57  0.58  0.17  0.29  0.27  0.30  0.07  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00
+   5  0.50  0.58  0.42  0.21  0.17  0.29  0.29  0.10  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00
+   6  0.57  0.60  0.38  0.17  0.30  0.36  0.25  0.23  0.08  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00
+   7  0.58  0.58  0.58  0.43  0.27  0.23  0.10  0.20  0.08  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00
+   8  0.47  0.50  0.54  0.46  0.29  0.36  0.23  0.30  0.21  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00
+   9  0.53  0.58  0.54  0.46  0.36  0.55  0.31  0.29  0.08  0.10  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00
+  10  0.58  0.46  0.54  0.36  0.42  0.36  0.43  0.33  0.10  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00
+cells with a trial: 1855/1890, min n per cell 1
+csv -> /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_185412_ids_sweep_grid.csv
+csv -> /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_185412_ids_sweep_dist.csv
+csv -> /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_185412_ids_sweep_conf.csv
+plot -> /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_185412_ids_sweep_grid.png
+plot -> /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_185412_ids_sweep_grid3d.png
+
+csv -> /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_185412_ids_sweep.csv
+plot -> /home/user/carla_and_yolo/experiments/move_in_attack/results/final2x_20261210/20261211_185412_ids_sweep.png
