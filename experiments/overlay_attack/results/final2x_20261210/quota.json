@@ -1,0 +1,42 @@
+{
+  "target": 30,
+  "step": 30,
+  "counts": {
+    "0.2": {
+      "success": 29,
+      "fail": 537
+    },
+    "0.3": {
+      "success": 29,
+      "fail": 300
+    },
+    "0.4": {
+      "success": 29,
+      "fail": 291
+    },
+    "0.5": {
+      "success": 30,
+      "fail": 125
+    },
+    "0.6": {
+      "success": 30,
+      "fail": 73
+    },
+    "0.7": {
+      "success": 30,
+      "fail": 33
+    }
+  },
+  "merged_runs": [
+    "20261212_072143_ids_overlay_bal_final2x_20261210_1",
+    "20261212_082803_ids_overlay_bal_final2x_20261210_2",
+    "20261212_093551_ids_overlay_bal_final2x_20261210_3",
+    "20261212_104204_ids_overlay_bal_final2x_20261210_4",
+    "20261212_114839_ids_overlay_bal_final2x_20261210_5",
+    "20261212_125546_ids_overlay_bal_final2x_20261210_6",
+    "20261212_140201_ids_overlay_bal_final2x_20261210_7",
+    "20261212_150859_ids_overlay_bal_final2x_20261210_8",
+    "20261212_161554_ids_overlay_bal_final2x_20261210_9",
+    "20261212_172242_ids_overlay_bal_final2x_20261210_10"
+  ]
+}

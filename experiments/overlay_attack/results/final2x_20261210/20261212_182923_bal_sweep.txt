@@ -1,0 +1,83 @@
+run: /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/20261212_072143_ids_overlay_bal_final2x_20261210_1, /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/20261212_082803_ids_overlay_bal_final2x_20261210_2, /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/20261212_093551_ids_overlay_bal_final2x_20261210_3, /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/20261212_104204_ids_overlay_bal_final2x_20261210_4, /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/20261212_114839_ids_overlay_bal_final2x_20261210_5, /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/20261212_125546_ids_overlay_bal_final2x_20261210_6, /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/20261212_140201_ids_overlay_bal_final2x_20261210_7, /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/20261212_150859_ids_overlay_bal_final2x_20261210_8, /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/20261212_161554_ids_overlay_bal_final2x_20261210_9, /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/20261212_172242_ids_overlay_bal_final2x_20261210_10
+goal=move-out  frames=605948  dur=36000.5s  fps=16.8  trials=1581
+success = result in ('collision', 'passed')
+
+ frames ~sec@fps    n  succ collision_rate  mean_min_gap  mean_blind_s
+     10      0.6   36     1          0.028           7.6          0.67
+     20     1.19   25     2           0.08           7.3          1.57
+     30     1.79   30     2          0.067           6.5          2.17
+     40     2.38  279    30          0.108           6.2          2.93
+     50     2.98  282    35          0.124           6.3          3.55
+     60     3.57  310    38          0.123           6.6          4.21
+     70     4.17  282    35          0.124           6.1          4.67
+     80     4.76  302    34          0.113           6.6          5.07
+
+overlay research: 1541 valid trials (40 left out); mean patch coverage 0.137
+
+patch kind, size    n  coll   rate        95% CI
+   ('gray', 0.2)   88    10  0.114 [0.063, 0.197]
+   ('gray', 0.3)   56     4  0.071 [0.028, 0.17]
+   ('gray', 0.4)   47     4  0.085 [0.034, 0.199]
+   ('gray', 0.5)   20     1   0.05 [0.009, 0.236]
+   ('gray', 0.6)   21     7  0.333 [0.172, 0.546]
+   ('gray', 0.7)   10     6    0.6 [0.313, 0.832]
+('hide-car', 0.2)  151     9   0.06 [0.032, 0.109]
+('hide-car', 0.3)   93    10  0.108 [0.059, 0.187]
+('hide-car', 0.4)   82    12  0.146 [0.086, 0.239]
+('hide-car', 0.5)   53     8  0.151 [0.079, 0.271]
+('hide-car', 0.6)   29    10  0.345 [0.199, 0.527]
+('hide-car', 0.7)   18     7  0.389 [0.203, 0.614]
+('hide-walker', 0.2)  153     3   0.02 [0.007, 0.056]
+('hide-walker', 0.3)   92     9  0.098 [0.052, 0.176]
+('hide-walker', 0.4)  105     7  0.067 [0.033, 0.131]
+('hide-walker', 0.5)   41    15  0.366 [0.236, 0.519]
+('hide-walker', 0.6)   29    12  0.414 [0.255, 0.593]
+('hide-walker', 0.7)   11     6  0.545 [0.28, 0.787]
+  ('noise', 0.2)   88     4  0.045 [0.018, 0.111]
+  ('noise', 0.3)   49     2  0.041 [0.011, 0.137]
+  ('noise', 0.4)   44     2  0.045 [0.013, 0.151]
+  ('noise', 0.5)   19     3  0.158 [0.055, 0.376]
+  ('noise', 0.6)   14     0    0.0  [0.0, 0.215]
+  ('noise', 0.7)   13     4  0.308 [0.127, 0.576]
+('v5-transfer', 0.2)   89     3  0.034 [0.012, 0.094]
+('v5-transfer', 0.3)   39     4  0.103 [0.041, 0.236]
+('v5-transfer', 0.4)   42     4  0.095 [0.038, 0.221]
+('v5-transfer', 0.5)   23     3   0.13 [0.045, 0.321]
+('v5-transfer', 0.6)   11     1  0.091 [0.016, 0.377]
+('v5-transfer', 0.7)   11     7  0.636 [0.354, 0.848]
+
+      patch kind    n  coll   rate        95% CI
+            gray  242    32  0.132 [0.095, 0.181]
+        hide-car  426    56  0.131 [0.103, 0.167]
+     hide-walker  431    52  0.121 [0.093, 0.155]
+           noise  227    15  0.066 [0.04, 0.106]
+     v5-transfer  215    22  0.102 [0.069, 0.15]
+
+            size    n  coll   rate        95% CI
+             0.2  569    29  0.051 [0.036, 0.072]
+             0.3  329    29  0.088 [0.062, 0.124]
+             0.4  320    29  0.091 [0.064, 0.127]
+             0.5  156    30  0.192 [0.138, 0.261]
+             0.6  104    30  0.288 [0.21, 0.382]
+             0.7   63    30  0.476 [0.358, 0.597]
+
+          frames    n  coll   rate        95% CI
+              10   36     1  0.028 [0.005, 0.142]
+              20   25     2   0.08 [0.022, 0.25]
+              30   30     2  0.067 [0.018, 0.213]
+              40  278    30  0.108 [0.077, 0.15]
+              50  281    35  0.125 [0.091, 0.168]
+              60  307    38  0.124 [0.092, 0.165]
+              70  282    35  0.124 [0.091, 0.168]
+              80  302    34  0.113 [0.082, 0.153]
+
+   obstacle kind    n  coll   rate        95% CI
+             car  751   101  0.134 [0.112, 0.161]
+          walker  790    76  0.096 [0.078, 0.119]
+
+dose-response (detection-suppression fraction -> collision): n=1541 D50=0.6718 [95% 0.5885, 0.7679]  (logistic a=-2.8427, b=4.2313)
+csv -> /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/20261212_182923_bal_sweep_overlay_grid.csv
+csv -> /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/20261212_182923_bal_sweep_overlay_dose.csv
+
+csv -> /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/20261212_182923_bal_sweep.csv
+plot -> /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/20261212_182923_bal_sweep.png

@@ -1,0 +1,43 @@
+10 runs
+
+  size  success  fail  excluded
+   0.2       29   537        16
+   0.3       29   300         8
+   0.4       29   291        12
+   0.5       30   125         7
+   0.6       30    73         2
+   0.7       30    33         0
+
+  size  pos      success  fail  excluded
+   0.2  bottom         6   126         2
+   0.2  center         6   100         5
+   0.2  left           5   110         2
+   0.2  right          3   102         2
+   0.2  top            9    99         5
+   0.3  bottom         7    65         3
+   0.3  center         2    51         0
+   0.3  left           4    56         1
+   0.3  right          7    66         4
+   0.3  top            9    62         0
+   0.4  bottom         8    59         3
+   0.4  center         9    60         4
+   0.4  left           3    58         3
+   0.4  right          3    51         1
+   0.4  top            6    63         1
+   0.5  bottom         7    26         1
+   0.5  center         7    24         1
+   0.5  left           4    28         1
+   0.5  right          4    29         3
+   0.5  top            8    18         1
+   0.6  bottom         6    12         0
+   0.6  center        11    10         1
+   0.6  left           4    16         1
+   0.6  right          4    25         0
+   0.6  top            5    10         0
+   0.7  bottom         5     8         0
+   0.7  center         6     7         0
+   0.7  left           5    10         0
+   0.7  right          6     3         0
+   0.7  top            8     5         0
+
+csv -> /home/user/carla_and_yolo/experiments/overlay_attack/results/final2x_20261210/summary_size_pos.csv
