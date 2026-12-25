@@ -1,0 +1,49 @@
+run: /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261213_092027_ids_glare_1of12, /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261213_103426_ids_glare_2of12, /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261213_115001_ids_glare_3of12, /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261213_130355_ids_glare_4of12, /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261213_141732_ids_glare_5of12, /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261213_153126_ids_glare_6of12, /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261213_164540_ids_glare_7of12, /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261213_180002_ids_glare_8of12, /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261213_191340_ids_glare_9of12, /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261213_202735_ids_glare_10of12, /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261213_214135_ids_glare_11of12, /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261213_225533_ids_glare_12of12
+goal=move-out  frames=819860  dur=43200.2s  fps=19.0  trials=1726
+success = result in ('collision', 'passed')
+
+ frames ~sec@fps    n  succ collision_rate  mean_min_gap  mean_blind_s
+     20     1.05  345    13          0.038           7.0          1.73
+     30     1.58  337    66          0.196           5.5          2.72
+     40     2.11  339    94          0.277           5.5           3.8
+     50     2.63  348   105          0.302           5.3          4.59
+     60     3.16  348   122          0.351           5.0          5.11
+
+glare research: 1713 valid trials (attack ran on a not-yet-braking ego); left out: 4 pre-braked, 0 where the attack never started
+rate = collision rate with its 95 % CI; seen_attacked / seen_clean = share of attacked frames where YOLO still found the obstacle on the attacked / the clean (counterfactual) frame
+
+    frames    n  succ   rate        95% CI mean_min_gap_m  seen_attacked     seen_clean  coverage_mean       sat_mean
+        20  344    13  0.038 [0.022, 0.064]          6.912          0.503          0.775          0.777          0.436
+        30  337    66  0.196 [0.157, 0.242]          5.516           0.54          0.829          0.777          0.442
+        40  338    94  0.278 [0.233, 0.328]           5.47           0.64          0.875           0.77          0.434
+        50  346   105  0.303 [0.257, 0.354]          5.201          0.655          0.884           0.77          0.429
+        60  348   122  0.351 [0.302, 0.402]          5.012          0.662          0.873          0.777          0.432
+
+      size    n  succ   rate        95% CI mean_min_gap_m  seen_attacked     seen_clean  coverage_mean       sat_mean
+       0.5  422    28  0.066 [0.046, 0.094]           7.44          0.808          0.866          0.291          0.155
+       1.0  436    98  0.225 [0.188, 0.266]          5.471          0.564          0.852            0.8          0.422
+       1.5  428   142  0.332 [0.289, 0.378]          4.776           0.51          0.843          0.999          0.577
+       2.0  427   132  0.309 [0.267, 0.355]          4.825          0.575          0.871            1.0          0.581
+
+ intensity    n  succ   rate        95% CI mean_min_gap_m  seen_attacked     seen_clean  coverage_mean       sat_mean
+      0.25  423    19  0.045 [0.029, 0.069]          6.887           0.82          0.869          0.775          0.084
+       0.5  427    49  0.115 [0.088, 0.148]          6.485          0.732          0.862          0.775          0.366
+      0.75  429   101  0.235 [0.198, 0.278]          5.752          0.612          0.866          0.779           0.53
+       1.0  434   231  0.532 [0.485, 0.579]          3.409          0.268          0.832          0.767          0.749
+
+      kind    n  succ   rate        95% CI mean_min_gap_m  seen_attacked     seen_clean  coverage_mean       sat_mean
+       car  859   141  0.164 [0.141, 0.19]          6.791          0.784          0.946          0.764          0.402
+    walker  854   259  0.303 [0.273, 0.335]          4.445          0.448          0.768          0.785          0.468
+
+dose-response (saturated share of the obstacle box -> collision): n=1713 D50=0.7934 [95% 0.7617, 0.8198]  (logistic a=-4.1169, b=5.1891)
+grid cells with a trial: 80, min n per cell 18
+csv -> /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261214_000909_ids_sweep_glare_grid.csv
+csv -> /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261214_000909_ids_sweep_glare_frames.csv
+csv -> /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261214_000909_ids_sweep_glare_size.csv
+csv -> /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261214_000909_ids_sweep_glare_intensity.csv
+csv -> /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261214_000909_ids_sweep_glare_kind.csv
+csv -> /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261214_000909_ids_sweep_glare_dose.csv
+plot -> /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261214_000909_ids_sweep_glare.png
+
+csv -> /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261214_000909_ids_sweep.csv
+plot -> /home/user/carla_and_yolo/experiments/glare_attack/results/final2x_20261210/20261214_000909_ids_sweep.png

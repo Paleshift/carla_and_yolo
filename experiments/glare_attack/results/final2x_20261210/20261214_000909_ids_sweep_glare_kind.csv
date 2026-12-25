@@ -1,0 +1,3 @@
+kind,n,success,rate,ci_lo,ci_hi,mean_min_gap_m,seen_attacked,seen_clean,coverage_mean,sat_mean
+car,859,141,0.164,0.141,0.19,6.791,0.784,0.946,0.764,0.402
+walker,854,259,0.303,0.273,0.335,4.445,0.448,0.768,0.785,0.468
