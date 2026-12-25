@@ -1,0 +1,3 @@
+start_m,n,success,rate,ci_lo,ci_hi,mean_min_gap_m,seen_attacked,seen_clean,hidden_max_m,dist_error_m,stale_max_s
+15.0,304,94,0.309,0.26,0.363,2.963,0.604,0.93,6.415,6.744,0.956
+20.0,427,120,0.281,0.24,0.325,3.571,0.599,0.926,6.379,6.045,0.962

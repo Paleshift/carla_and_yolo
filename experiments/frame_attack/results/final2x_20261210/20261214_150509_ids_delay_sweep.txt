@@ -1,0 +1,36 @@
+run: /home/user/carla_and_yolo/experiments/frame_attack/results/final2x_20261210/20261214_073754_ids_freeze_delay_1of6, /home/user/carla_and_yolo/experiments/frame_attack/results/final2x_20261210/20261214_085259_ids_freeze_delay_2of6, /home/user/carla_and_yolo/experiments/frame_attack/results/final2x_20261210/20261214_100703_ids_freeze_delay_3of6, /home/user/carla_and_yolo/experiments/frame_attack/results/final2x_20261210/20261214_112119_ids_freeze_delay_4of6, /home/user/carla_and_yolo/experiments/frame_attack/results/final2x_20261210/20261214_123704_ids_freeze_delay_5of6, /home/user/carla_and_yolo/experiments/frame_attack/results/final2x_20261210/20261214_135122_ids_freeze_delay_6of6
+goal=move-out  frames=434110  dur=21600.1s  fps=20.1  trials=876
+success = result in ('collision', 'passed')
+
+ frames ~sec@fps    n  succ collision_rate  mean_min_gap  mean_blind_s
+ 100000  4975.12  870   215          0.247           4.6          None
+
+freeze research: 731 valid trials (attack ran on a not-yet-braking ego); left out: 137 pre-braked, 4 where the attack never started, 0 whose stale frame predates the obstacle
+rate = collision rate with its 95 % CI; seen_attacked / seen_clean = share of attacked frames where YOLO still found the obstacle on the attacked / the clean (counterfactual) frame
+
+     delay    n  succ   rate        95% CI mean_min_gap_m  seen_attacked     seen_clean   hidden_max_m   dist_error_m    stale_max_s
+         3  145     5  0.034 [0.015, 0.078]          6.401          0.839          0.929          2.289          2.344          0.338
+         5  143     7  0.049 [0.024, 0.098]          5.232          0.816          0.944          3.627          3.548          0.547
+        10  144    30  0.208 [0.15, 0.282]          3.103          0.609          0.931          6.392          5.744          1.031
+        15  151    66  0.437 [0.361, 0.517]          1.379            0.4          0.916          8.644          8.469           1.32
+        20  148   106  0.716 [0.639, 0.783]          0.637          0.274          0.914         10.795         11.405          1.531
+
+   start_m    n  succ   rate        95% CI mean_min_gap_m  seen_attacked     seen_clean   hidden_max_m   dist_error_m    stale_max_s
+      15.0  304    94  0.309 [0.26, 0.363]          2.963          0.604           0.93          6.415          6.744          0.956
+      20.0  427   120  0.281 [0.24, 0.325]          3.571          0.599          0.926          6.379          6.045          0.962
+
+      kind    n  succ   rate        95% CI mean_min_gap_m  seen_attacked     seen_clean   hidden_max_m   dist_error_m    stale_max_s
+       car  365    95   0.26 [0.218, 0.308]          3.501          0.682          0.937          6.204            6.5          0.927
+    walker  366   119  0.325 [0.279, 0.375]          3.136          0.515          0.918          6.583           6.17          0.992
+
+dose-response (approach hidden by the stale frame (m) -> collision): n=731 D50=8.9207 [95% 8.6063, 9.2786]  (logistic a=-5.0602, b=0.5672)
+grid cells with a trial: 10, min n per cell 58
+csv -> /home/user/carla_and_yolo/experiments/frame_attack/results/final2x_20261210/20261214_150509_ids_delay_sweep_freeze_grid.csv
+csv -> /home/user/carla_and_yolo/experiments/frame_attack/results/final2x_20261210/20261214_150509_ids_delay_sweep_freeze_delay.csv
+csv -> /home/user/carla_and_yolo/experiments/frame_attack/results/final2x_20261210/20261214_150509_ids_delay_sweep_freeze_start_m.csv
+csv -> /home/user/carla_and_yolo/experiments/frame_attack/results/final2x_20261210/20261214_150509_ids_delay_sweep_freeze_kind.csv
+csv -> /home/user/carla_and_yolo/experiments/frame_attack/results/final2x_20261210/20261214_150509_ids_delay_sweep_freeze_dose.csv
+plot -> /home/user/carla_and_yolo/experiments/frame_attack/results/final2x_20261210/20261214_150509_ids_delay_sweep_freeze.png
+
+csv -> /home/user/carla_and_yolo/experiments/frame_attack/results/final2x_20261210/20261214_150509_ids_delay_sweep.csv
+plot -> /home/user/carla_and_yolo/experiments/frame_attack/results/final2x_20261210/20261214_150509_ids_delay_sweep.png
