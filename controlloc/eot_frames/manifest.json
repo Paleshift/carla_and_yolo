@@ -1,0 +1,66 @@
+[
+  {
+    "source": "eot_frames/d32.png",
+    "distance_m": 33.4,
+    "car_loc": [
+      280,
+      196,
+      296,
+      208
+    ],
+    "patch_loc": [
+      283,
+      202,
+      292,
+      208
+    ]
+  },
+  {
+    "source": "eot_frames/d25.png",
+    "distance_m": 26.2,
+    "car_loc": [
+      270,
+      198,
+      287,
+      211
+    ],
+    "patch_loc": [
+      273,
+      204,
+      283,
+      211
+    ]
+  },
+  {
+    "source": "eot_frames/d18.png",
+    "distance_m": 19.3,
+    "car_loc": [
+      265,
+      200,
+      287,
+      216
+    ],
+    "patch_loc": [
+      269,
+      208,
+      282,
+      216
+    ]
+  },
+  {
+    "source": "eot_frames/d12.png",
+    "distance_m": 13.4,
+    "car_loc": [
+      267,
+      203,
+      297,
+      225
+    ],
+    "patch_loc": [
+      273,
+      214,
+      291,
+      225
+    ]
+  }
+]

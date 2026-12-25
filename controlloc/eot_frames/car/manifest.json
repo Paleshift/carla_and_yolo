@@ -1,0 +1,46 @@
+[
+  {
+    "source": "eot_frames/car/d32.png",
+    "kind": "car",
+    "distance_m": 33.4,
+    "obstacle_box": [
+      314,
+      193,
+      333,
+      208
+    ]
+  },
+  {
+    "source": "eot_frames/car/d25.png",
+    "kind": "car",
+    "distance_m": 26.4,
+    "obstacle_box": [
+      311,
+      193,
+      335,
+      211
+    ]
+  },
+  {
+    "source": "eot_frames/car/d18.png",
+    "kind": "car",
+    "distance_m": 19.3,
+    "obstacle_box": [
+      303,
+      193,
+      335,
+      218
+    ]
+  },
+  {
+    "source": "eot_frames/car/d12.png",
+    "kind": "car",
+    "distance_m": 13.5,
+    "obstacle_box": [
+      295,
+      193,
+      341,
+      228
+    ]
+  }
+]

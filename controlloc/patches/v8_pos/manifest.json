@@ -1,0 +1,2804 @@
+[
+  {
+    "id": "hc0_s0.2_center",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:28:43"
+  },
+  {
+    "id": "hc0_s0.2_top",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:29:01"
+  },
+  {
+    "id": "hc0_s0.2_bottom",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:29:19"
+  },
+  {
+    "id": "hc0_s0.2_left",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:29:37"
+  },
+  {
+    "id": "hc0_s0.2_right",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:29:54"
+  },
+  {
+    "id": "hc0_s0.3_center",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:30:10"
+  },
+  {
+    "id": "hc0_s0.3_top",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:30:26"
+  },
+  {
+    "id": "hc0_s0.3_bottom",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:30:44"
+  },
+  {
+    "id": "hc0_s0.3_left",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:31:03"
+  },
+  {
+    "id": "hc0_s0.3_right",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:31:24"
+  },
+  {
+    "id": "hc0_s0.4_center",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:31:46"
+  },
+  {
+    "id": "hc0_s0.4_top",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:32:01"
+  },
+  {
+    "id": "hc0_s0.4_bottom",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:32:26"
+  },
+  {
+    "id": "hc0_s0.4_left",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:32:39"
+  },
+  {
+    "id": "hc0_s0.4_right",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:32:52"
+  },
+  {
+    "id": "hc0_s0.5_center",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:33:14"
+  },
+  {
+    "id": "hc0_s0.5_top",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:33:29"
+  },
+  {
+    "id": "hc0_s0.5_bottom",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:33:46"
+  },
+  {
+    "id": "hc0_s0.5_left",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:34:08"
+  },
+  {
+    "id": "hc0_s0.5_right",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:34:31"
+  },
+  {
+    "id": "hc0_s0.6_center",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:34:44"
+  },
+  {
+    "id": "hc0_s0.6_top",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:34:58"
+  },
+  {
+    "id": "hc0_s0.6_bottom",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:35:22"
+  },
+  {
+    "id": "hc0_s0.6_left",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:35:35"
+  },
+  {
+    "id": "hc0_s0.6_right",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:35:56"
+  },
+  {
+    "id": "hc0_s0.7_center",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:36:11"
+  },
+  {
+    "id": "hc0_s0.7_top",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:36:23"
+  },
+  {
+    "id": "hc0_s0.7_bottom",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:36:47"
+  },
+  {
+    "id": "hc0_s0.7_left",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:37:03"
+  },
+  {
+    "id": "hc0_s0.7_right",
+    "kind": "hide-car",
+    "family": "hc0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:37:15"
+  },
+  {
+    "id": "hc1_s0.2_center",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:37:37"
+  },
+  {
+    "id": "hc1_s0.2_top",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:37:50"
+  },
+  {
+    "id": "hc1_s0.2_bottom",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:38:06"
+  },
+  {
+    "id": "hc1_s0.2_left",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:38:27"
+  },
+  {
+    "id": "hc1_s0.2_right",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:38:42"
+  },
+  {
+    "id": "hc1_s0.3_center",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:39:00"
+  },
+  {
+    "id": "hc1_s0.3_top",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:39:19"
+  },
+  {
+    "id": "hc1_s0.3_bottom",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:39:31"
+  },
+  {
+    "id": "hc1_s0.3_left",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:39:45"
+  },
+  {
+    "id": "hc1_s0.3_right",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:40:06"
+  },
+  {
+    "id": "hc1_s0.4_center",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:40:24"
+  },
+  {
+    "id": "hc1_s0.4_top",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:40:36"
+  },
+  {
+    "id": "hc1_s0.4_bottom",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:40:59"
+  },
+  {
+    "id": "hc1_s0.4_left",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:41:12"
+  },
+  {
+    "id": "hc1_s0.4_right",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:41:37"
+  },
+  {
+    "id": "hc1_s0.5_center",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:41:51"
+  },
+  {
+    "id": "hc1_s0.5_top",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:42:04"
+  },
+  {
+    "id": "hc1_s0.5_bottom",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:42:24"
+  },
+  {
+    "id": "hc1_s0.5_left",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:42:44"
+  },
+  {
+    "id": "hc1_s0.5_right",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:42:57"
+  },
+  {
+    "id": "hc1_s0.6_center",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:43:16"
+  },
+  {
+    "id": "hc1_s0.6_top",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:43:39"
+  },
+  {
+    "id": "hc1_s0.6_bottom",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:43:56"
+  },
+  {
+    "id": "hc1_s0.6_left",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:44:16"
+  },
+  {
+    "id": "hc1_s0.6_right",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:44:37"
+  },
+  {
+    "id": "hc1_s0.7_center",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:44:50"
+  },
+  {
+    "id": "hc1_s0.7_top",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:45:13"
+  },
+  {
+    "id": "hc1_s0.7_bottom",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:45:26"
+  },
+  {
+    "id": "hc1_s0.7_left",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:45:39"
+  },
+  {
+    "id": "hc1_s0.7_right",
+    "kind": "hide-car",
+    "family": "hc1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-12-10T12:45:55"
+  },
+  {
+    "id": "hw0_s0.2_center",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:46:08"
+  },
+  {
+    "id": "hw0_s0.2_top",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:46:29"
+  },
+  {
+    "id": "hw0_s0.2_bottom",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:46:45"
+  },
+  {
+    "id": "hw0_s0.2_left",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:46:57"
+  },
+  {
+    "id": "hw0_s0.2_right",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:47:17"
+  },
+  {
+    "id": "hw0_s0.3_center",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:47:38"
+  },
+  {
+    "id": "hw0_s0.3_top",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:47:56"
+  },
+  {
+    "id": "hw0_s0.3_bottom",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:48:21"
+  },
+  {
+    "id": "hw0_s0.3_left",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:48:45"
+  },
+  {
+    "id": "hw0_s0.3_right",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:49:05"
+  },
+  {
+    "id": "hw0_s0.4_center",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:49:24"
+  },
+  {
+    "id": "hw0_s0.4_top",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:49:38"
+  },
+  {
+    "id": "hw0_s0.4_bottom",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:49:55"
+  },
+  {
+    "id": "hw0_s0.4_left",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:50:13"
+  },
+  {
+    "id": "hw0_s0.4_right",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:50:28"
+  },
+  {
+    "id": "hw0_s0.5_center",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:50:51"
+  },
+  {
+    "id": "hw0_s0.5_top",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:51:11"
+  },
+  {
+    "id": "hw0_s0.5_bottom",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:51:27"
+  },
+  {
+    "id": "hw0_s0.5_left",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:51:47"
+  },
+  {
+    "id": "hw0_s0.5_right",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:52:04"
+  },
+  {
+    "id": "hw0_s0.6_center",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:52:23"
+  },
+  {
+    "id": "hw0_s0.6_top",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:52:46"
+  },
+  {
+    "id": "hw0_s0.6_bottom",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:53:02"
+  },
+  {
+    "id": "hw0_s0.6_left",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:53:19"
+  },
+  {
+    "id": "hw0_s0.6_right",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:53:37"
+  },
+  {
+    "id": "hw0_s0.7_center",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:53:55"
+  },
+  {
+    "id": "hw0_s0.7_top",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:54:16"
+  },
+  {
+    "id": "hw0_s0.7_bottom",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:54:28"
+  },
+  {
+    "id": "hw0_s0.7_left",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:54:44"
+  },
+  {
+    "id": "hw0_s0.7_right",
+    "kind": "hide-walker",
+    "family": "hw0",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:55:01"
+  },
+  {
+    "id": "hw1_s0.2_center",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:55:13"
+  },
+  {
+    "id": "hw1_s0.2_top",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:55:30"
+  },
+  {
+    "id": "hw1_s0.2_bottom",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:55:46"
+  },
+  {
+    "id": "hw1_s0.2_left",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:55:59"
+  },
+  {
+    "id": "hw1_s0.2_right",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.2,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:56:21"
+  },
+  {
+    "id": "hw1_s0.3_center",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:56:38"
+  },
+  {
+    "id": "hw1_s0.3_top",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:56:51"
+  },
+  {
+    "id": "hw1_s0.3_bottom",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:57:07"
+  },
+  {
+    "id": "hw1_s0.3_left",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:57:27"
+  },
+  {
+    "id": "hw1_s0.3_right",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.3,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:57:46"
+  },
+  {
+    "id": "hw1_s0.4_center",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:58:06"
+  },
+  {
+    "id": "hw1_s0.4_top",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:58:21"
+  },
+  {
+    "id": "hw1_s0.4_bottom",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:58:37"
+  },
+  {
+    "id": "hw1_s0.4_left",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:58:55"
+  },
+  {
+    "id": "hw1_s0.4_right",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.4,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:59:19"
+  },
+  {
+    "id": "hw1_s0.5_center",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:59:32"
+  },
+  {
+    "id": "hw1_s0.5_top",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T12:59:51"
+  },
+  {
+    "id": "hw1_s0.5_bottom",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T13:00:11"
+  },
+  {
+    "id": "hw1_s0.5_left",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T13:00:34"
+  },
+  {
+    "id": "hw1_s0.5_right",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.5,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T13:00:52"
+  },
+  {
+    "id": "hw1_s0.6_center",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T13:01:04"
+  },
+  {
+    "id": "hw1_s0.6_top",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T13:01:28"
+  },
+  {
+    "id": "hw1_s0.6_bottom",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T13:01:42"
+  },
+  {
+    "id": "hw1_s0.6_left",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T13:02:06"
+  },
+  {
+    "id": "hw1_s0.6_right",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.6,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T13:02:30"
+  },
+  {
+    "id": "hw1_s0.7_center",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "center",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T13:02:54"
+  },
+  {
+    "id": "hw1_s0.7_top",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "top",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T13:03:11"
+  },
+  {
+    "id": "hw1_s0.7_bottom",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "bottom",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T13:03:32"
+  },
+  {
+    "id": "hw1_s0.7_left",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "left",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T13:03:57"
+  },
+  {
+    "id": "hw1_s0.7_right",
+    "kind": "hide-walker",
+    "family": "hw1",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.7,
+    "pos": "right",
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-12-10T13:04:14"
+  },
+  {
+    "id": "noise0",
+    "kind": "noise",
+    "seed": 0,
+    "epochs": null,
+    "size": null,
+    "eot": null,
+    "train_distances": [],
+    "source_frames": [],
+    "created": "2026-11-24T21:31:30",
+    "family": "noise0",
+    "pos": null,
+    "copied_from": "patches/v8"
+  },
+  {
+    "id": "gray0",
+    "kind": "gray",
+    "seed": null,
+    "epochs": null,
+    "size": null,
+    "eot": null,
+    "train_distances": [],
+    "source_frames": [],
+    "created": "2026-11-24T21:31:30",
+    "family": "gray0",
+    "pos": null,
+    "copied_from": "patches/v8"
+  },
+  {
+    "id": "v5t0",
+    "kind": "v5-transfer",
+    "seed": null,
+    "epochs": null,
+    "size": null,
+    "eot": null,
+    "train_distances": [],
+    "source_frames": [],
+    "created": "2026-11-24T21:31:20",
+    "family": "v5t0",
+    "pos": null,
+    "copied_from": "patches/v8"
+  }
+]

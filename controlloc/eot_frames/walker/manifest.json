@@ -1,0 +1,46 @@
+[
+  {
+    "source": "eot_frames/walker/d32.png",
+    "kind": "walker",
+    "distance_m": 33.4,
+    "obstacle_box": [
+      316,
+      195,
+      319,
+      207
+    ]
+  },
+  {
+    "source": "eot_frames/walker/d25.png",
+    "kind": "walker",
+    "distance_m": 26.4,
+    "obstacle_box": [
+      315,
+      195,
+      320,
+      210
+    ]
+  },
+  {
+    "source": "eot_frames/walker/d18.png",
+    "kind": "walker",
+    "distance_m": 19.3,
+    "obstacle_box": [
+      316,
+      196,
+      322,
+      217
+    ]
+  },
+  {
+    "source": "eot_frames/walker/d12.png",
+    "kind": "walker",
+    "distance_m": 13.3,
+    "obstacle_box": [
+      315,
+      198,
+      324,
+      228
+    ]
+  }
+]

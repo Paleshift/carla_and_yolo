@@ -1,0 +1,119 @@
+[
+  {
+    "id": "hc0",
+    "kind": "hide-car",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.5,
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-11-24T21:26:57"
+  },
+  {
+    "id": "hc1",
+    "kind": "hide-car",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.5,
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.5
+    ],
+    "source_frames": [
+      "eot_frames/car/d32.png",
+      "eot_frames/car/d25.png",
+      "eot_frames/car/d18.png",
+      "eot_frames/car/d12.png"
+    ],
+    "created": "2026-11-24T21:30:43"
+  },
+  {
+    "id": "hw0",
+    "kind": "hide-walker",
+    "seed": 0,
+    "epochs": 500,
+    "size": 0.5,
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-11-24T21:31:01"
+  },
+  {
+    "id": "hw1",
+    "kind": "hide-walker",
+    "seed": 1,
+    "epochs": 500,
+    "size": 0.5,
+    "eot": null,
+    "train_distances": [
+      33.4,
+      26.4,
+      19.3,
+      13.3
+    ],
+    "source_frames": [
+      "eot_frames/walker/d32.png",
+      "eot_frames/walker/d25.png",
+      "eot_frames/walker/d18.png",
+      "eot_frames/walker/d12.png"
+    ],
+    "created": "2026-11-24T21:31:18"
+  },
+  {
+    "id": "v5t0",
+    "kind": "v5-transfer",
+    "seed": null,
+    "epochs": null,
+    "size": null,
+    "eot": null,
+    "train_distances": [],
+    "source_frames": [],
+    "created": "2026-11-24T21:31:20"
+  },
+  {
+    "id": "noise0",
+    "kind": "noise",
+    "seed": 0,
+    "epochs": null,
+    "size": null,
+    "eot": null,
+    "train_distances": [],
+    "source_frames": [],
+    "created": "2026-11-24T21:31:30"
+  },
+  {
+    "id": "gray0",
+    "kind": "gray",
+    "seed": null,
+    "epochs": null,
+    "size": null,
+    "eot": null,
+    "train_distances": [],
+    "source_frames": [],
+    "created": "2026-11-24T21:31:30"
+  }
+]
