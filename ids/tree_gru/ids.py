@@ -8,7 +8,7 @@
 #     python ids_dataset/runner.py ids/tree_gru/ids.py --split test
 #
 # Per frame:  Tracker (lead object in the ego lane, 42 + 9 values)  +  scene.Scene (image level, repeated frames,
-# box changes, 46 values)  ->  per attack: tree score, GRU score, or their mean (chosen on held-out training runs)
+# box changes, 54 values)  ->  per attack: tree score, GRU score, or their mean (chosen on held-out training runs)
 # ->  alert hold per attack (smoothing, on/off levels, keep-on frames)  ->  OR.
 #
 # What each detector may read (so that it learns the attack, not how the experiment was run):
